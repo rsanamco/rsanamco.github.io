@@ -225,7 +225,7 @@
           "y": 312,
           "w": 30,
           "h": 80,
-          "size": 18,
+          "size": 16,
           "color": "#ffffff",
           "radius": 8,
           "devices": {
@@ -404,7 +404,7 @@
         "color": "#f9f9f9"
       },
       "free:c746c819-0fe7-4f63-bb5f-516545d2a5cb": {
-        "fontSize": "18px",
+        "fontSize": "16px",
         "textAlign": "center"
       }
     },
