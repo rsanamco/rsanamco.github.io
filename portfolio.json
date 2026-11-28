@@ -152,7 +152,7 @@
           "id": "efc10baa-5d10-4df3-8a02-9a505e664839",
           "kind": "text",
           "value": "I’m a creative 2D Background and Visual Development Artist with a strong background in animation and games.  My work is driven by imagination, visual storytelling, and a passion for creating worlds with personality and atmosphere. With a strong understanding of color, lighting, composition, and perspective, I create stylized and hand-painted environments that support the story and artistic vision of each project.  I enjoy exploring different art styles, developing creative concepts, and transforming ideas into meaningful visual experiences.",
-          "x": 47.28518713758567,
+          "x": 46.863468634686356,
           "y": 251,
           "w": 30,
           "h": 80,
@@ -161,7 +161,7 @@
           "radius": 8,
           "devices": {
             "desktop": {
-              "x": 47.28518713758567,
+              "x": 46.863468634686356,
               "y": 251,
               "w": 30,
               "h": 80
@@ -232,7 +232,21 @@
             "w": 1473,
             "h": 398
           }
+        },
+        "heroTitle": {
+          "desktop": {
+            "x": 8,
+            "y": 8
+          }
         }
+      }
+    },
+    "textStyles": {
+      "free:efc10baa-5d10-4df3-8a02-9a505e664839": {
+        "textAlign": "center"
+      },
+      "heroTitle": {
+        "color": "#f9f9f9"
       }
     }
   },
@@ -256,7 +270,7 @@
   ],
   "heroSubtitle": "",
   "appearance": {
-    "background": "#1c1c1c",
+    "background": "#1a1819",
     "text": "#e3e3e3",
     "accent": "#d5b992",
     "card": "#222222",
@@ -271,7 +285,7 @@
     "subtitleColor": "#bbbbbb",
     "theme": "Dark"
   },
-  "heroTitle": "Background & Visual artist.",
+  "heroTitle": "Amal Hesham",
   "banner": "artwork/fd2dbc68-64f9-46fc-98aa-16d79e8d0997.png",
   "logo": "artwork/424c7eb3-f1df-49d4-8a2a-d9795104a1fe.png"
 }
