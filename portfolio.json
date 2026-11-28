@@ -327,12 +327,12 @@
       }
     },
     "globalSlides": {
-      "width": 61,
+      "width": 60,
       "height": 500,
       "mobileWidth": 100,
       "mobileHeight": 280,
-      "fit": "Contain",
-      "ratio": "16:9",
+      "fit": "Cover",
+      "ratio": "Custom",
       "align": "Center",
       "radius": 12
     }
