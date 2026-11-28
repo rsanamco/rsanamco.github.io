@@ -216,8 +216,8 @@
           "value": "I’m a creative 2D Background and Visual Development Artist with a strong background in animation and games.  My work is driven by imagination, visual storytelling, and a passion for creating worlds with personality and atmosphere. With a strong understanding of color, lighting, composition, and perspective, I create stylized and hand-painted environments that support the story and artistic vision of each project.  I enjoy exploring different art styles, developing creative concepts, and transforming ideas into meaningful visual experiences.",
           "x": 48.1286241433843,
           "y": 235,
-          "w": 28.94043226146547,
-          "h": 476,
+          "w": 30.152872957301003,
+          "h": 336,
           "size": 23,
           "color": "#ffffff",
           "radius": 8,
@@ -225,8 +225,8 @@
             "desktop": {
               "x": 48.1286241433843,
               "y": 235,
-              "w": 28.94043226146547,
-              "h": 476
+              "w": 30.152872957301003,
+              "h": 336
             }
           }
         }
@@ -248,13 +248,17 @@
         "image:banner": {
           "desktop": {
             "x": 0,
-            "y": 0
+            "y": 0,
+            "w": 701,
+            "h": 313
           }
         },
         "banner": {
           "desktop": {
             "x": 8,
-            "y": -16
+            "y": -16,
+            "w": 704,
+            "h": 314
           }
         },
         "logo": {
