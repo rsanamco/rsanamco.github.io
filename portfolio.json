@@ -248,7 +248,7 @@
         "image:slide:1": {
           "desktop": {
             "x": 0,
-            "y": 0,
+            "y": -104,
             "w": 1586,
             "h": 503
           }
@@ -256,17 +256,17 @@
         "image:slide:0": {
           "desktop": {
             "x": 0,
-            "y": 0,
-            "w": 1403,
-            "h": 500
+            "y": -16,
+            "w": 1413,
+            "h": 648
           }
         },
         "highlights": {
           "desktop": {
-            "x": 8,
-            "y": -8,
-            "w": 840,
-            "h": 622
+            "x": 0,
+            "y": -16,
+            "w": 1459,
+            "h": 623
           }
         },
         "image:slide:2": {
@@ -291,8 +291,8 @@
         },
         "work": {
           "desktop": {
-            "x": 8,
-            "y": -32
+            "x": 0,
+            "y": 256
           }
         },
         "aboutHeading": {
@@ -315,6 +315,12 @@
             "x": 0,
             "y": 40
           }
+        },
+        "filters": {
+          "desktop": {
+            "x": 0,
+            "y": 0
+          }
         }
       }
     },
@@ -327,11 +333,11 @@
       }
     },
     "globalSlides": {
-      "width": 60,
+      "width": 100,
       "height": 500,
       "mobileWidth": 100,
       "mobileHeight": 280,
-      "fit": "Cover",
+      "fit": "Original",
       "ratio": "Custom",
       "align": "Center",
       "radius": 12
