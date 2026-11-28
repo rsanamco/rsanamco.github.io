@@ -65,7 +65,8 @@
     "sectionStyles": {
       "heroTitle": {},
       "heroSubtitle": {},
-      "about": {}
+      "about": {},
+      "work": {}
     },
     "sectionOrder": [
       "heroTitle",
@@ -95,7 +96,9 @@
       "extras": {},
       "navContact": {},
       "mode": {},
-      "image:slide:0": {}
+      "image:slide:0": {},
+      "workHeading": {},
+      "work": {}
     },
     "studio": {
       "responsive": {
@@ -130,6 +133,12 @@
           "desktop": {}
         },
         "mode": {
+          "desktop": {}
+        },
+        "workHeading": {
+          "desktop": {}
+        },
+        "work": {
           "desktop": {}
         }
       },
@@ -301,6 +310,18 @@
             "x": -8,
             "y": 0
           }
+        },
+        "workHeading": {
+          "desktop": {
+            "x": 0,
+            "y": -32
+          }
+        },
+        "filters": {
+          "desktop": {
+            "x": 0,
+            "y": -40
+          }
         }
       }
     },
@@ -318,6 +339,9 @@
         "textAlign": "center"
       },
       "heroSubtitle": {
+        "textAlign": "center"
+      },
+      "workHeading": {
         "textAlign": "center"
       }
     },
