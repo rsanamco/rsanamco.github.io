@@ -101,10 +101,12 @@
       "work": {},
       "highlights": {},
       "footer": {},
-      "image:cover:0": {},
-      "gallery": {
-        "layer": 1
-      }
+      "image:cover:0": {
+        "x": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "gallery": {}
     },
     "studio": {
       "responsive": {
@@ -116,7 +118,6 @@
         },
         "gallery": {
           "desktop": {
-            "hidden": true,
             "x": 0
           }
         },
@@ -284,8 +285,8 @@
       "positions": {
         "image:cover:0": {
           "desktop": {
-            "x": 0,
-            "y": 0,
+            "x": -344,
+            "y": -40,
             "w": 1283,
             "h": 899.5556030273438
           }
@@ -293,8 +294,7 @@
         "gallery": {
           "desktop": {
             "x": 8,
-            "y": -16,
-            "hidden": true,
+            "y": -24,
             "w": 1277.7777709960938,
             "h": 1068.2222290039062
           }
