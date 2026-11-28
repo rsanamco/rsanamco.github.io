@@ -28,7 +28,9 @@
         "offset": 0,
         "width": 50
       },
-      "highlights": {}
+      "highlights": {},
+      "work": {},
+      "contact": {}
     },
     "sectionOrder": [
       "heroTitle",
@@ -77,7 +79,15 @@
       "highlights": {
         "x": -4,
         "y": 0
-      }
+      },
+      "workHeading": {},
+      "work": {},
+      "filters": {},
+      "bio": {},
+      "aboutHeading": {},
+      "extras": {},
+      "contactHeading": {},
+      "contact": {}
     },
     "studio": {
       "responsive": {
@@ -113,6 +123,30 @@
           }
         },
         "logo": {
+          "desktop": {}
+        },
+        "workHeading": {
+          "desktop": {}
+        },
+        "work": {
+          "desktop": {}
+        },
+        "filters": {
+          "desktop": {}
+        },
+        "bio": {
+          "desktop": {}
+        },
+        "aboutHeading": {
+          "desktop": {}
+        },
+        "extras": {
+          "desktop": {}
+        },
+        "contactHeading": {
+          "desktop": {}
+        },
+        "contact": {
           "desktop": {}
         }
       },
@@ -157,8 +191,8 @@
           "id": "efc10baa-5d10-4df3-8a02-9a505e664839",
           "kind": "text",
           "value": "I’m a creative 2D Background and Visual Development Artist with a strong background in animation and games.  My work is driven by imagination, visual storytelling, and a passion for creating worlds with personality and atmosphere. With a strong understanding of color, lighting, composition, and perspective, I create stylized and hand-painted environments that support the story and artistic vision of each project.  I enjoy exploring different art styles, developing creative concepts, and transforming ideas into meaningful visual experiences.",
-          "x": 46.863468634686356,
-          "y": 251,
+          "x": 47.70690564048498,
+          "y": 299,
           "w": 28.94043226146547,
           "h": 476,
           "size": 25,
@@ -166,8 +200,8 @@
           "radius": 8,
           "devices": {
             "desktop": {
-              "x": 46.863468634686356,
-              "y": 251,
+              "x": 47.70690564048498,
+              "y": 299,
               "w": 28.94043226146547,
               "h": 476
             }
@@ -242,6 +276,39 @@
           "desktop": {
             "x": 8,
             "y": 8
+          }
+        },
+        "workHeading": {
+          "desktop": {
+            "x": 0,
+            "y": 8
+          }
+        },
+        "work": {
+          "desktop": {
+            "x": 8,
+            "y": -32
+          }
+        },
+        "aboutHeading": {
+          "desktop": {
+            "hidden": true
+          }
+        },
+        "bio": {
+          "desktop": {
+            "hidden": true
+          }
+        },
+        "extras": {
+          "desktop": {
+            "hidden": true
+          }
+        },
+        "contact": {
+          "desktop": {
+            "x": 0,
+            "y": 40
           }
         }
       }
