@@ -34,7 +34,8 @@
       "role": "background artist",
       "software": "",
       "links": "https://youtu.be/E0HM6CIrpqc?si=BajSl3QtKjgW-lX2",
-      "draft": false
+      "draft": false,
+      "hidden": false
     },
     {
       "title": "New project",
@@ -42,7 +43,8 @@
       "description": "",
       "images": [],
       "videos": [],
-      "blocks": []
+      "blocks": [],
+      "hidden": false
     },
     {
       "title": "New project",
@@ -50,7 +52,8 @@
       "description": "",
       "images": [],
       "videos": [],
-      "blocks": []
+      "blocks": [],
+      "hidden": true
     }
   ],
   "options": {
@@ -66,7 +69,8 @@
       "heroTitle": {},
       "heroSubtitle": {},
       "about": {},
-      "work": {}
+      "work": {},
+      "highlights": {}
     },
     "sectionOrder": [
       "heroTitle",
@@ -98,7 +102,8 @@
       "mode": {},
       "image:slide:0": {},
       "workHeading": {},
-      "work": {}
+      "work": {},
+      "highlights": {}
     },
     "studio": {
       "responsive": {
@@ -139,6 +144,9 @@
           "desktop": {}
         },
         "work": {
+          "desktop": {}
+        },
+        "highlights": {
           "desktop": {}
         }
       },
@@ -745,7 +753,8 @@
       "title": "green out break"
     },
     {
-      "title": "New highlight"
+      "title": "Basement",
+      "media": "artwork/b9c3acaf-1199-43ac-8f1e-6533709777ef.jpg"
     }
   ],
   "heroSubtitle": "I’m a creative 2D Background and Visual Development Artist with a strong background in animation and games.\n\nMy work is driven by imagination, visual storytelling, and a passion for creating worlds with personality and atmosphere. With a strong understanding of color, lighting, composition, and perspective, I create stylized and hand-painted environments that support the story and artistic vision of each project.\n\nI enjoy exploring different art styles, developing creative concepts, and transforming ideas into meaningful visual experiences.",
