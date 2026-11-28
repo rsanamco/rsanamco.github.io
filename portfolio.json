@@ -30,7 +30,9 @@
       },
       "highlights": {},
       "work": {},
-      "contact": {}
+      "contact": {},
+      "about": {},
+      "footer": {}
     },
     "sectionOrder": [
       "heroTitle",
@@ -88,7 +90,11 @@
       "extras": {},
       "contactHeading": {},
       "contact": {},
-      "image:slide:6": {}
+      "image:slide:6": {},
+      "about": {},
+      "footer": {},
+      "heroSubtitle": {},
+      "links": {}
     },
     "studio": {
       "responsive": {
@@ -148,6 +154,18 @@
           "desktop": {}
         },
         "contact": {
+          "desktop": {}
+        },
+        "about": {
+          "desktop": {}
+        },
+        "footer": {
+          "desktop": {}
+        },
+        "heroSubtitle": {
+          "desktop": {}
+        },
+        "links": {
           "desktop": {}
         }
       },
@@ -286,7 +304,7 @@
         "workHeading": {
           "desktop": {
             "x": 0,
-            "y": 8
+            "y": 0
           }
         },
         "work": {
@@ -297,17 +315,23 @@
         },
         "aboutHeading": {
           "desktop": {
-            "hidden": true
+            "hidden": true,
+            "x": 40,
+            "y": 40
           }
         },
         "bio": {
           "desktop": {
-            "hidden": true
+            "hidden": true,
+            "x": 8,
+            "y": -40
           }
         },
         "extras": {
           "desktop": {
-            "hidden": true
+            "hidden": true,
+            "x": 8,
+            "y": -16
           }
         },
         "contact": {
@@ -319,7 +343,26 @@
         "filters": {
           "desktop": {
             "x": 0,
-            "y": 0
+            "y": -8
+          }
+        },
+        "about": {
+          "desktop": {
+            "x": 16,
+            "y": 656,
+            "hidden": true
+          }
+        },
+        "footer": {
+          "desktop": {
+            "x": 8,
+            "y": 160
+          }
+        },
+        "heroSubtitle": {
+          "desktop": {
+            "x": 16,
+            "y": 232
           }
         }
       }
