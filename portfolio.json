@@ -70,11 +70,14 @@
         "y": 696
       },
       "mode": {},
-      "highlights": {},
       "image:logo": {},
       "logo": {},
       "image:slide:3": {},
-      "image:slide:2": {}
+      "image:slide:2": {},
+      "highlights": {
+        "x": -4,
+        "y": 0
+      }
     },
     "studio": {
       "responsive": {
@@ -105,7 +108,9 @@
           "desktop": {}
         },
         "highlights": {
-          "desktop": {}
+          "desktop": {
+            "width": 50
+          }
         },
         "logo": {
           "desktop": {}
@@ -154,17 +159,17 @@
           "value": "I’m a creative 2D Background and Visual Development Artist with a strong background in animation and games.  My work is driven by imagination, visual storytelling, and a passion for creating worlds with personality and atmosphere. With a strong understanding of color, lighting, composition, and perspective, I create stylized and hand-painted environments that support the story and artistic vision of each project.  I enjoy exploring different art styles, developing creative concepts, and transforming ideas into meaningful visual experiences.",
           "x": 46.863468634686356,
           "y": 251,
-          "w": 30,
-          "h": 80,
-          "size": 30,
+          "w": 28.94043226146547,
+          "h": 476,
+          "size": 20,
           "color": "#ffffff",
           "radius": 8,
           "devices": {
             "desktop": {
               "x": 46.863468634686356,
               "y": 251,
-              "w": 30,
-              "h": 80
+              "w": 28.94043226146547,
+              "h": 476
             }
           }
         }
@@ -205,22 +210,22 @@
           "desktop": {
             "x": 0,
             "y": 0,
-            "w": 1474,
-            "h": 456
+            "w": 1412,
+            "h": 308
           }
         },
         "image:slide:0": {
           "desktop": {
             "x": 0,
             "y": 0,
-            "w": 1421,
-            "h": 432
+            "w": 1443,
+            "h": 506
           }
         },
         "highlights": {
           "desktop": {
             "x": 0,
-            "y": 0,
+            "y": 40,
             "w": 1452,
             "h": 639
           }
