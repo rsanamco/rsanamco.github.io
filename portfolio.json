@@ -224,8 +224,8 @@
         },
         "highlights": {
           "desktop": {
-            "x": 0,
-            "y": 40,
+            "x": 8,
+            "y": -8,
             "w": 1452,
             "h": 639
           }
@@ -253,6 +253,16 @@
       "heroTitle": {
         "color": "#f9f9f9"
       }
+    },
+    "globalSlides": {
+      "width": 60,
+      "height": 500,
+      "mobileWidth": 100,
+      "mobileHeight": 280,
+      "fit": "Cover",
+      "ratio": "Custom",
+      "align": "Center",
+      "radius": 12
     }
   },
   "highlights": [
