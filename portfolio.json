@@ -331,8 +331,8 @@
       "height": 500,
       "mobileWidth": 100,
       "mobileHeight": 280,
-      "fit": "Cover",
-      "ratio": "Custom",
+      "fit": "Contain",
+      "ratio": "16:9",
       "align": "Center",
       "radius": 12
     }
