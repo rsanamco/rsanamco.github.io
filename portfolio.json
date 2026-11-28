@@ -4,7 +4,39 @@
   "linkedin": "https://www.linkedin.com/in/amal-hesham-156313292?utm_source=share_via&utm_content=profile&utm_medium=member_android",
   "instagram": "https://www.instagram.com/amal_loloa?hvrq=ZXUwbnl0bDhyYTZ0",
   "artstation": "https://www.artstation.com/rsanamco",
-  "albums": [],
+  "albums": [
+    {
+      "title": "Assaf",
+      "category": "",
+      "description": "animated series ",
+      "images": [
+        "artwork/80d73e26-5172-4bb3-8c23-e34381ef82fd.jpg",
+        "artwork/e170f7f0-69ff-4622-a992-a633546e390b.jpg",
+        "artwork/2c043216-5140-4856-bf80-9c89a92f1b55.jpg",
+        "artwork/fd23541a-8b7d-4bd6-aa0f-3a285e27ae7a.jpg",
+        "artwork/7fa01295-3633-4a36-9c3a-878fe4b81d93.jpg",
+        "artwork/7163d1bc-7304-4d1d-9d3b-bec75af89830.jpg",
+        "artwork/23a41682-0b0b-496e-8d3a-983876f1f4fc.jpeg",
+        "artwork/4440beb6-bb9d-415c-9230-703c5a267536.jpg",
+        "artwork/f89e7564-d033-4bec-818c-b9a9ea52e86e.jpg",
+        "artwork/a5014769-023b-49f9-9980-d5da486984d9.jpg",
+        "artwork/36ce2409-0f1b-4752-a98a-15a28438df1a.jpg",
+        "artwork/4063a2a1-c665-48f0-93ef-c1474fcccc3c.jpg",
+        "artwork/c9764875-00c1-4e17-8b70-984e3d8bfa46.jpg",
+        "artwork/fdbd9b92-72fc-4f2e-b8b9-5e7e6e8ef948.jpg",
+        "artwork/512a3f41-f43c-4473-b597-dcb086d32bf1.jpg",
+        "artwork/59cf3fe8-b23e-4824-8513-3230829420b2.jpg",
+        "artwork/c728ecf0-1c32-469b-ac09-05db37d57da8.jpg",
+        "artwork/f5b8afa8-aa08-41d0-80c1-d83c8d399b88.png"
+      ],
+      "videos": [],
+      "blocks": [],
+      "role": "background artist",
+      "software": "",
+      "links": "https://youtu.be/E0HM6CIrpqc?si=BajSl3QtKjgW-lX2",
+      "draft": false
+    }
+  ],
   "options": {
     "availability": true,
     "mode": true,
@@ -98,7 +130,9 @@
       "about": {},
       "footer": {},
       "heroSubtitle": {},
-      "links": {}
+      "links": {},
+      "gallery": {},
+      "image:cover:0": {}
     },
     "studio": {
       "responsive": {
@@ -174,6 +208,9 @@
             "width": 100,
             "y": 0
           }
+        },
+        "gallery": {
+          "desktop": {}
         }
       },
       "items": [],
@@ -193,6 +230,82 @@
         {
           "path": "artwork/e931bacf-338b-4d1e-91a5-cf48cacaf0c6.mp3",
           "name": "Sunborn - Evening Thoughts (freetouse.com).mp3"
+        },
+        {
+          "path": "artwork/fd23541a-8b7d-4bd6-aa0f-3a285e27ae7a.jpg",
+          "name": "ASF_EP01_SC03_SH006_BG_V2.jpg"
+        },
+        {
+          "path": "artwork/4063a2a1-c665-48f0-93ef-c1474fcccc3c.jpg",
+          "name": "ASF_EP01_SC06_SH010_BG.jpg"
+        },
+        {
+          "path": "artwork/7fa01295-3633-4a36-9c3a-878fe4b81d93.jpg",
+          "name": "ASF_EP3_SC02_SH004_BGV1_AMAL.jpg"
+        },
+        {
+          "path": "artwork/c9764875-00c1-4e17-8b70-984e3d8bfa46.jpg",
+          "name": "ASF_EP1_SC014_SH007_BGV2_AMAL.jpg"
+        },
+        {
+          "path": "artwork/7163d1bc-7304-4d1d-9d3b-bec75af89830.jpg",
+          "name": "ASF_EP1_SC014_SH007_BGV2_AMAL.jpg"
+        },
+        {
+          "path": "artwork/fdbd9b92-72fc-4f2e-b8b9-5e7e6e8ef948.jpg",
+          "name": "shool 1.jpg"
+        },
+        {
+          "path": "artwork/36ce2409-0f1b-4752-a98a-15a28438df1a.jpg",
+          "name": "ASF_EP3_SC06_SH013_BGV1_AMAL.jpg"
+        },
+        {
+          "path": "artwork/23a41682-0b0b-496e-8d3a-983876f1f4fc.jpeg",
+          "name": "din room.jpg.jpeg"
+        },
+        {
+          "path": "artwork/512a3f41-f43c-4473-b597-dcb086d32bf1.jpg",
+          "name": "WhatsApp Image 2024-05-29 at 10.24.24_d6d04287.jpg"
+        },
+        {
+          "path": "artwork/2c043216-5140-4856-bf80-9c89a92f1b55.jpg",
+          "name": "ASF_EP5_SC02_SH003_BGV1_AMAL.jpg"
+        },
+        {
+          "path": "artwork/59cf3fe8-b23e-4824-8513-3230829420b2.jpg",
+          "name": "ASF_EP01_SC08_SH017_BG_V2_AMAL.jpg"
+        },
+        {
+          "path": "artwork/c728ecf0-1c32-469b-ac09-05db37d57da8.jpg",
+          "name": "ASF_EP01_SC08_SH012_BG.jpg"
+        },
+        {
+          "path": "artwork/4440beb6-bb9d-415c-9230-703c5a267536.jpg",
+          "name": "ASF_EP3_SC07_SH012_BGV1_AMAL.jpg"
+        },
+        {
+          "path": "artwork/f5b8afa8-aa08-41d0-80c1-d83c8d399b88.png",
+          "name": "ASF_EP01_SC05_SH003_BG.png"
+        },
+        {
+          "path": "artwork/e170f7f0-69ff-4622-a992-a633546e390b.jpg",
+          "name": "ASF_EP3_SC04_SH002_BGV1_AMAL.jpg"
+        },
+        {
+          "path": "artwork/268a0b48-d0b6-4160-8475-62bfb79047f0.jpg",
+          "name": "asaaf room close shotutvcd.jpg"
+        },
+        {
+          "path": "artwork/f89e7564-d033-4bec-818c-b9a9ea52e86e.jpg",
+          "name": "WhatsApp Image 2024-06-13 at 12.35.36_4f87a32d.jpg"
+        },
+        {
+          "path": "artwork/a5014769-023b-49f9-9980-d5da486984d9.jpg",
+          "name": "WhatsApp Image 2024-04-21 at 17.26.41_64d04689.jpg"
+        },
+        {
+          "path": "artwork/80d73e26-5172-4bb3-8c23-e34381ef82fd.jpg",
+          "name": "images.jpg"
         }
       ],
       "music": "artwork/e931bacf-338b-4d1e-91a5-cf48cacaf0c6.mp3",
@@ -213,7 +326,8 @@
       "slide:6": {
         "ratio": "16/9",
         "frame": "polaroid"
-      }
+      },
+      "cover:0": {}
     },
     "canvas": {
       "items": [
@@ -390,6 +504,18 @@
             "y": 0,
             "w": 1434,
             "h": 114
+          }
+        },
+        "image:cover:0": {
+          "desktop": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "gallery": {
+          "desktop": {
+            "x": 0,
+            "y": 8
           }
         }
       }
