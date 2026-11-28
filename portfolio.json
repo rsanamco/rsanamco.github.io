@@ -70,7 +70,8 @@
       "heroSubtitle": {},
       "about": {},
       "work": {},
-      "highlights": {}
+      "highlights": {},
+      "footer": {}
     },
     "sectionOrder": [
       "heroTitle",
@@ -85,11 +86,6 @@
     "moves": {
       "heroTitle": {},
       "filters": {},
-      "gallery": {},
-      "image:cover:0": {
-        "x": -0.8368200836820083,
-        "y": 5
-      },
       "image:art:0:3": {},
       "image:art:0:0": {},
       "heroSubtitle": {},
@@ -103,7 +99,12 @@
       "image:slide:0": {},
       "workHeading": {},
       "work": {},
-      "highlights": {}
+      "highlights": {},
+      "footer": {},
+      "image:cover:0": {},
+      "gallery": {
+        "layer": 1
+      }
     },
     "studio": {
       "responsive": {
@@ -114,7 +115,10 @@
           "desktop": {}
         },
         "gallery": {
-          "desktop": {}
+          "desktop": {
+            "hidden": true,
+            "x": 0
+          }
         },
         "heroSubtitle": {
           "desktop": {}
@@ -147,6 +151,9 @@
           "desktop": {}
         },
         "highlights": {
+          "desktop": {}
+        },
+        "footer": {
           "desktop": {}
         }
       },
@@ -268,24 +275,28 @@
         "ratio": "16/9",
         "frame": "polaroid"
       },
-      "cover:0": {},
       "art:0:3": {},
-      "art:0:0": {}
+      "art:0:0": {},
+      "cover:0": {}
     },
     "canvas": {
       "items": [],
       "positions": {
         "image:cover:0": {
           "desktop": {
-            "x": -16,
-            "y": 8
+            "x": 0,
+            "y": 0,
+            "w": 1283,
+            "h": 899.5556030273438
           }
         },
         "gallery": {
           "desktop": {
             "x": 8,
-            "y": 0,
-            "hidden": true
+            "y": -16,
+            "hidden": true,
+            "w": 1277.7777709960938,
+            "h": 1068.2222290039062
           }
         },
         "aboutHeading": {
