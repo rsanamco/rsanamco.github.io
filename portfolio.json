@@ -216,7 +216,28 @@
       }
     },
     "canvas": {
-      "items": [],
+      "items": [
+        {
+          "id": "c746c819-0fe7-4f63-bb5f-516545d2a5cb",
+          "kind": "text",
+          "value": "Double-click to edit",
+          "x": 46.81075382182394,
+          "y": 256,
+          "w": 30,
+          "h": 80,
+          "size": 28,
+          "color": "#ffffff",
+          "radius": 8,
+          "devices": {
+            "desktop": {
+              "x": 46.81075382182394,
+              "y": 256,
+              "w": 30,
+              "h": 80
+            }
+          }
+        }
+      ],
       "positions": {
         "image:logo": {
           "desktop": {
@@ -235,7 +256,7 @@
         },
         "image:banner": {
           "desktop": {
-            "x": 0,
+            "x": -32,
             "y": 0,
             "w": 701,
             "h": 313
