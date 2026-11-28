@@ -64,7 +64,8 @@
     },
     "sectionStyles": {
       "heroTitle": {},
-      "heroSubtitle": {}
+      "heroSubtitle": {},
+      "about": {}
     },
     "sectionOrder": [
       "heroTitle",
@@ -86,7 +87,15 @@
       },
       "image:art:0:3": {},
       "image:art:0:0": {},
-      "heroSubtitle": {}
+      "heroSubtitle": {},
+      "navAbout": {},
+      "about": {},
+      "aboutHeading": {},
+      "bio": {},
+      "extras": {},
+      "navContact": {},
+      "mode": {},
+      "image:slide:0": {}
     },
     "studio": {
       "responsive": {
@@ -100,6 +109,27 @@
           "desktop": {}
         },
         "heroSubtitle": {
+          "desktop": {}
+        },
+        "navAbout": {
+          "desktop": {}
+        },
+        "about": {
+          "desktop": {}
+        },
+        "aboutHeading": {
+          "desktop": {}
+        },
+        "bio": {
+          "desktop": {}
+        },
+        "extras": {
+          "desktop": {}
+        },
+        "navContact": {
+          "desktop": {}
+        },
+        "mode": {
           "desktop": {}
         }
       },
@@ -239,6 +269,37 @@
             "x": 8,
             "y": 0,
             "hidden": true
+          }
+        },
+        "aboutHeading": {
+          "desktop": {
+            "hidden": true
+          }
+        },
+        "bio": {
+          "desktop": {
+            "hidden": true
+          }
+        },
+        "extras": {
+          "desktop": {
+            "hidden": true
+          }
+        },
+        "about": {
+          "desktop": {
+            "hidden": true
+          }
+        },
+        "navAbout": {
+          "desktop": {
+            "hidden": true
+          }
+        },
+        "navContact": {
+          "desktop": {
+            "x": -8,
+            "y": 0
           }
         }
       }
