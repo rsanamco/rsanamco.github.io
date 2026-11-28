@@ -87,7 +87,8 @@
       "aboutHeading": {},
       "extras": {},
       "contactHeading": {},
-      "contact": {}
+      "contact": {},
+      "image:slide:6": {}
     },
     "studio": {
       "responsive": {
@@ -183,6 +184,10 @@
       "slide:3": {},
       "slide:2": {
         "radius": 20
+      },
+      "slide:6": {
+        "ratio": "16/9",
+        "frame": "polaroid"
       }
     },
     "canvas": {
@@ -191,17 +196,17 @@
           "id": "efc10baa-5d10-4df3-8a02-9a505e664839",
           "kind": "text",
           "value": "I’m a creative 2D Background and Visual Development Artist with a strong background in animation and games.  My work is driven by imagination, visual storytelling, and a passion for creating worlds with personality and atmosphere. With a strong understanding of color, lighting, composition, and perspective, I create stylized and hand-painted environments that support the story and artistic vision of each project.  I enjoy exploring different art styles, developing creative concepts, and transforming ideas into meaningful visual experiences.",
-          "x": 47.70690564048498,
-          "y": 299,
+          "x": 46.863468634686356,
+          "y": 243,
           "w": 28.94043226146547,
           "h": 476,
-          "size": 25,
+          "size": 23,
           "color": "#ffffff",
           "radius": 8,
           "devices": {
             "desktop": {
-              "x": 47.70690564048498,
-              "y": 299,
+              "x": 46.863468634686356,
+              "y": 243,
               "w": 28.94043226146547,
               "h": 476
             }
@@ -244,24 +249,24 @@
           "desktop": {
             "x": 0,
             "y": 0,
-            "w": 1412,
-            "h": 308
+            "w": 1586,
+            "h": 503
           }
         },
         "image:slide:0": {
           "desktop": {
             "x": 0,
             "y": 0,
-            "w": 1443,
-            "h": 506
+            "w": 1403,
+            "h": 500
           }
         },
         "highlights": {
           "desktop": {
             "x": 8,
             "y": -8,
-            "w": 1452,
-            "h": 639
+            "w": 840,
+            "h": 622
           }
         },
         "image:slide:2": {
@@ -322,7 +327,7 @@
       }
     },
     "globalSlides": {
-      "width": 60,
+      "width": 61,
       "height": 500,
       "mobileWidth": 100,
       "mobileHeight": 280,
@@ -356,6 +361,9 @@
     {
       "media": "artwork/3c55128e-1dd6-4b6f-8ce9-76fc9b16966f.jpg",
       "title": "green out break"
+    },
+    {
+      "title": "New highlight"
     }
   ],
   "heroSubtitle": "",
