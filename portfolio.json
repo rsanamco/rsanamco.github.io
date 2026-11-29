@@ -10,7 +10,7 @@
       "category": "",
       "description": "animated series ",
       "images": [
-        "artwork/80d73e26-5172-4bb3-8c23-e34381ef82fd.jpg",
+        "artwork/4cff67ca-7693-4277-93a2-64dc60e69463.png",
         "artwork/e170f7f0-69ff-4622-a992-a633546e390b.jpg",
         "artwork/2c043216-5140-4856-bf80-9c89a92f1b55.jpg",
         "artwork/fd23541a-8b7d-4bd6-aa0f-3a285e27ae7a.jpg",
@@ -54,6 +54,14 @@
       "videos": [],
       "blocks": [],
       "hidden": true
+    },
+    {
+      "title": "New project",
+      "category": "",
+      "description": "",
+      "images": [],
+      "videos": [],
+      "blocks": []
     }
   ],
   "options": {
@@ -101,11 +109,12 @@
       "work": {},
       "highlights": {},
       "footer": {},
+      "image:slide:1": {},
       "image:cover:0": {
         "x": 0,
-        "y": 0,
-        "scale": 1
+        "y": 24
       },
+      "image:slide:6": {},
       "gallery": {}
     },
     "studio": {
@@ -117,9 +126,8 @@
           "desktop": {}
         },
         "gallery": {
-          "desktop": {
-            "x": 0
-          }
+          "tablet": {},
+          "desktop": {}
         },
         "heroSubtitle": {
           "desktop": {}
@@ -259,7 +267,8 @@
       ],
       "music": "artwork/e931bacf-338b-4d1e-91a5-cf48cacaf0c6.mp3",
       "loop": true,
-      "volume": 40
+      "volume": 40,
+      "device": "desktop"
     },
     "imageStyles": {
       "slide:0": {},
@@ -278,14 +287,19 @@
       },
       "art:0:3": {},
       "art:0:0": {},
-      "cover:0": {}
+      "cover:0": {
+        "x": 46,
+        "y": 40,
+        "frame": "none",
+        "hover": "none"
+      }
     },
     "canvas": {
       "items": [],
       "positions": {
         "image:cover:0": {
           "desktop": {
-            "x": -344,
+            "x": -352,
             "y": -40,
             "w": 1283,
             "h": 899.5556030273438
@@ -293,7 +307,7 @@
         },
         "gallery": {
           "desktop": {
-            "x": 8,
+            "x": 16,
             "y": -24,
             "w": 1277.7777709960938,
             "h": 1068.2222290039062
@@ -340,6 +354,12 @@
           "desktop": {
             "x": 0,
             "y": -40
+          }
+        },
+        "work": {
+          "desktop": {
+            "x": 0,
+            "y": -32
           }
         }
       }
@@ -752,10 +772,6 @@
       "media": "artwork/8e588366-ec4a-4568-91c4-bf1f2df6b572.jpeg"
     },
     {
-      "title": "Basement",
-      "media": "artwork/9cd411a3-bc02-424c-b9bd-299dc58593ad.jpg"
-    },
-    {
       "title": "stars collector",
       "media": "artwork/8a91044d-b170-431c-b56c-74bb82c5fbbc.jpg"
     },
@@ -765,7 +781,11 @@
     },
     {
       "title": "Basement",
-      "media": "artwork/b9c3acaf-1199-43ac-8f1e-6533709777ef.jpg"
+      "media": "artwork/b35b35c7-99a2-49fa-92d0-8e3ad4e6d460.jpg"
+    },
+    {
+      "title": "Basement",
+      "media": "artwork/437abec5-2bae-41e6-8250-fceb41328e02.jpg"
     }
   ],
   "heroSubtitle": "I’m a creative 2D Background and Visual Development Artist with a strong background in animation and games.\n\nMy work is driven by imagination, visual storytelling, and a passion for creating worlds with personality and atmosphere. With a strong understanding of color, lighting, composition, and perspective, I create stylized and hand-painted environments that support the story and artistic vision of each project.\n\nI enjoy exploring different art styles, developing creative concepts, and transforming ideas into meaningful visual experiences.",
