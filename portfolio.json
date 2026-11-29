@@ -10,7 +10,7 @@
       "category": "",
       "description": "short movie about kid curiosity ",
       "images": [
-        "artwork/d1edc341-54fa-4b65-9320-cfd86ecf0325.jpg",
+        "artwork/982518f5-82f1-4052-bc2e-bac20df4b256.jpg",
         "artwork/ede78594-d9ca-446e-95db-b454b6dc4ed2.jpg",
         "artwork/7fbb49a9-891e-42ab-b9df-2b1cc051f013.jpg",
         "artwork/4320b020-ff4d-4a2a-bc90-156275ced551.jpg",
@@ -27,7 +27,8 @@
         "artwork/9230dd08-bf9c-4b14-8763-810f47d1d2ae.jpg",
         "artwork/2e706293-3c58-4205-8eb6-b5096fbf275c.jpg",
         "artwork/2c1970df-a4f1-46cb-aff6-ee2f58e32232.jpg",
-        "artwork/3f8441e3-c8bb-4f95-b862-ec75efb71b2c.jpg"
+        "artwork/3f8441e3-c8bb-4f95-b862-ec75efb71b2c.jpg",
+        "artwork/ad3e3710-ddab-4207-9edc-de75129c3e04.jpg"
       ],
       "videos": [],
       "blocks": [],
@@ -350,8 +351,8 @@
       "positions": {
         "image:cover:0": {
           "desktop": {
-            "x": -232,
-            "y": 0,
+            "x": -248,
+            "y": -8,
             "w": 1283,
             "h": 899.5556030273438
           }
