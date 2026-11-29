@@ -6,9 +6,38 @@
   "artstation": "https://www.artstation.com/rsanamco",
   "albums": [
     {
+      "title": "Basement",
+      "category": "",
+      "description": "short movie about kid curiosity ",
+      "images": [
+        "artwork/d1edc341-54fa-4b65-9320-cfd86ecf0325.jpg",
+        "artwork/ede78594-d9ca-446e-95db-b454b6dc4ed2.jpg",
+        "artwork/7fbb49a9-891e-42ab-b9df-2b1cc051f013.jpg",
+        "artwork/4320b020-ff4d-4a2a-bc90-156275ced551.jpg",
+        "artwork/607acfea-96ec-4247-86d2-721a61595164.jpg",
+        "artwork/89f8a4e4-609c-42de-9751-f31dc894db23.jpg",
+        "artwork/a7334ca4-1bee-4378-819d-3041f71a1971.jpg",
+        "artwork/2777beda-479e-4ba3-acf0-9278750707b3.jpg",
+        "artwork/5a642983-c50c-47cc-baa3-ed065df16504.jpg",
+        "artwork/0de88a8a-354c-43c5-8009-9701069dcc57.jpg",
+        "artwork/14876ce1-1183-40ca-b2a9-320e50d6fbd1.jpg",
+        "artwork/2498d901-3c88-4051-b9c3-1e0b09c14dec.jpg",
+        "artwork/10a93380-a8b2-496e-9cdc-3f6b8bfff4e6.jpg",
+        "artwork/5bb50de3-ffc3-455f-8cba-5b3d2cbeb2be.jpg",
+        "artwork/9230dd08-bf9c-4b14-8763-810f47d1d2ae.jpg",
+        "artwork/2e706293-3c58-4205-8eb6-b5096fbf275c.jpg",
+        "artwork/2c1970df-a4f1-46cb-aff6-ee2f58e32232.jpg",
+        "artwork/3f8441e3-c8bb-4f95-b862-ec75efb71b2c.jpg"
+      ],
+      "videos": [],
+      "blocks": [],
+      "hidden": false,
+      "role": "background and visual art"
+    },
+    {
       "title": "Assaf",
       "category": "",
-      "description": "animated series  about  desert rescue team the main charchter will join ",
+      "description": "animated series about desert rescue team the main character will join  them after his dad died what will happen...",
       "images": [
         "artwork/4cff67ca-7693-4277-93a2-64dc60e69463.png",
         "artwork/e170f7f0-69ff-4622-a992-a633546e390b.jpg",
@@ -17,9 +46,9 @@
         "artwork/7fa01295-3633-4a36-9c3a-878fe4b81d93.jpg",
         "artwork/7163d1bc-7304-4d1d-9d3b-bec75af89830.jpg",
         "artwork/23a41682-0b0b-496e-8d3a-983876f1f4fc.jpeg",
-        "artwork/4440beb6-bb9d-415c-9230-703c5a267536.jpg",
-        "artwork/f89e7564-d033-4bec-818c-b9a9ea52e86e.jpg",
-        "artwork/a5014769-023b-49f9-9980-d5da486984d9.jpg",
+        "artwork/f0f0dba7-aa8a-4792-9857-cf2947b3c2bb.jpg",
+        "artwork/967868ce-7cbe-46a9-b30d-d5213a7c25ef.jpg",
+        "artwork/050ef994-8926-49c5-a4c8-8eb8045fd8db.jpg",
         "artwork/36ce2409-0f1b-4752-a98a-15a28438df1a.jpg",
         "artwork/4063a2a1-c665-48f0-93ef-c1474fcccc3c.jpg",
         "artwork/c9764875-00c1-4e17-8b70-984e3d8bfa46.jpg",
@@ -44,7 +73,7 @@
       "images": [],
       "videos": [],
       "blocks": [],
-      "hidden": false
+      "hidden": true
     },
     {
       "title": "New project",
@@ -52,8 +81,7 @@
       "description": "",
       "images": [],
       "videos": [],
-      "blocks": [],
-      "hidden": true
+      "blocks": []
     },
     {
       "title": "New project",
@@ -114,14 +142,16 @@
       "image:slide:1": {},
       "image:cover:0": {
         "x": 0,
-        "y": 24
+        "y": 0,
+        "scale": 1
       },
       "image:slide:6": {},
       "gallery": {},
       "image:slide:4": {},
       "image:slide:5": {},
       "image:slide:2": {},
-      "image:slide:3": {}
+      "image:slide:3": {},
+      "image:cover:1": {}
     },
     "studio": {
       "responsive": {
@@ -295,28 +325,40 @@
       "art:0:3": {},
       "art:0:0": {},
       "cover:0": {
-        "x": 46,
-        "y": 40,
+        "x": 39,
+        "y": 6,
         "frame": "none",
-        "hover": "none"
+        "hover": "none",
+        "ratio": "3/4",
+        "radius": 26
       },
       "slide:4": {},
-      "slide:5": {}
+      "slide:5": {},
+      "cover:1": {
+        "y": 49,
+        "x": 50,
+        "border": 0,
+        "radius": 10,
+        "ratio": "3/4",
+        "frame": "none",
+        "rotation": 0,
+        "color": "#65482f"
+      }
     },
     "canvas": {
       "items": [],
       "positions": {
         "image:cover:0": {
           "desktop": {
-            "x": -352,
-            "y": -40,
+            "x": -232,
+            "y": 0,
             "w": 1283,
             "h": 899.5556030273438
           }
         },
         "gallery": {
           "desktop": {
-            "x": 16,
+            "x": 8,
             "y": -16,
             "w": 1277.7777709960938,
             "h": 1068.2222290039062
@@ -372,6 +414,12 @@
           }
         },
         "highlights": {
+          "desktop": {
+            "x": 0,
+            "y": 8
+          }
+        },
+        "image:cover:1": {
           "desktop": {
             "x": 0,
             "y": 8
