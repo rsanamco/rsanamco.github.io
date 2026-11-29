@@ -156,7 +156,8 @@
       "image:slide:5": {},
       "image:slide:2": {},
       "image:slide:3": {},
-      "image:cover:1": {}
+      "image:cover:1": {},
+      "navigation": {}
     },
     "studio": {
       "responsive": {
@@ -168,7 +169,9 @@
         },
         "gallery": {
           "tablet": {},
-          "desktop": {}
+          "desktop": {
+            "hidden": false
+          }
         },
         "heroSubtitle": {
           "desktop": {}
@@ -204,6 +207,9 @@
           "desktop": {}
         },
         "footer": {
+          "desktop": {}
+        },
+        "navigation": {
           "desktop": {}
         }
       },
@@ -304,6 +310,22 @@
         {
           "path": "artwork/0ad99e34-700d-477b-bcba-6ec8300d442f.mp4",
           "name": "chr.mp4"
+        },
+        {
+          "path": "artwork/38136be0-cea2-4669-b4fc-6d3b9b3cd514.jpg",
+          "name": "artiist story.jpg"
+        },
+        {
+          "path": "artwork/a9a4ff49-8389-4e7c-ac26-c828371a9216.jpg",
+          "name": "artiist story.jpg"
+        },
+        {
+          "path": "artwork/b211a9e9-f5fd-4fdf-9fe1-5a894758d0cc.png",
+          "name": "artiist story.png"
+        },
+        {
+          "path": "artwork/a7dfecf7-bc08-4343-9782-d23c49b8158d.png",
+          "name": "artiist story.png"
         }
       ],
       "music": "artwork/e931bacf-338b-4d1e-91a5-cf48cacaf0c6.mp3",
@@ -331,11 +353,12 @@
       "art:0:0": {},
       "cover:0": {
         "x": 39,
-        "y": 1,
+        "y": 3,
         "frame": "none",
         "hover": "none",
         "ratio": "3/4",
-        "radius": 28
+        "radius": 10,
+        "color": "#27483f"
       },
       "slide:4": {},
       "slide:5": {},
@@ -355,7 +378,7 @@
       "positions": {
         "image:cover:0": {
           "desktop": {
-            "x": -248,
+            "x": -240,
             "y": -8,
             "w": 1283,
             "h": 899.5556030273438
@@ -365,8 +388,8 @@
           "desktop": {
             "x": 8,
             "y": -16,
-            "w": 1277.7777709960938,
-            "h": 1068.2222290039062
+            "w": 1394,
+            "h": 966
           }
         },
         "aboutHeading": {
@@ -824,7 +847,7 @@
     "slideEffect": "Fade",
     "slideTransitionMs": 900,
     "cinematicLayout": 1,
-    "loadingImage": "artwork/0ad99e34-700d-477b-bcba-6ec8300d442f.mp4"
+    "loadingImage": "artwork/a7dfecf7-bc08-4343-9782-d23c49b8158d.png"
   },
   "highlights": [
     {
