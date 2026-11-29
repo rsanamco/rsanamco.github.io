@@ -268,7 +268,8 @@
       "music": "artwork/e931bacf-338b-4d1e-91a5-cf48cacaf0c6.mp3",
       "loop": true,
       "volume": 40,
-      "device": "desktop"
+      "device": "desktop",
+      "menu": {}
     },
     "imageStyles": {
       "slide:0": {},
