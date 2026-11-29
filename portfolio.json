@@ -78,7 +78,9 @@
       "heroSubtitle": {},
       "about": {},
       "work": {},
-      "highlights": {},
+      "highlights": {
+        "align": "center"
+      },
       "footer": {}
     },
     "sectionOrder": [
@@ -115,7 +117,11 @@
         "y": 24
       },
       "image:slide:6": {},
-      "gallery": {}
+      "gallery": {},
+      "image:slide:4": {},
+      "image:slide:5": {},
+      "image:slide:2": {},
+      "image:slide:3": {}
     },
     "studio": {
       "responsive": {
@@ -293,7 +299,9 @@
         "y": 40,
         "frame": "none",
         "hover": "none"
-      }
+      },
+      "slide:4": {},
+      "slide:5": {}
     },
     "canvas": {
       "items": [],
@@ -361,6 +369,12 @@
           "desktop": {
             "x": 0,
             "y": -32
+          }
+        },
+        "highlights": {
+          "desktop": {
+            "x": 0,
+            "y": 8
           }
         }
       }
@@ -773,8 +787,8 @@
       "media": "artwork/8e588366-ec4a-4568-91c4-bf1f2df6b572.jpeg"
     },
     {
-      "title": "stars collector",
-      "media": "artwork/8a91044d-b170-431c-b56c-74bb82c5fbbc.jpg"
+      "title": "transylmenia",
+      "media": "artwork/87147ae3-aa10-4319-b771-6ead1d9a102f.jpg"
     },
     {
       "media": "artwork/3c55128e-1dd6-4b6f-8ce9-76fc9b16966f.jpg",
@@ -785,7 +799,7 @@
       "media": "artwork/b35b35c7-99a2-49fa-92d0-8e3ad4e6d460.jpg"
     },
     {
-      "title": "Basement",
+      "title": "Un plug ",
       "media": "artwork/437abec5-2bae-41e6-8250-fceb41328e02.jpg"
     }
   ],
