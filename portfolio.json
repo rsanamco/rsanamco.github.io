@@ -85,6 +85,14 @@
       "images": [],
       "videos": [],
       "blocks": []
+    },
+    {
+      "title": "New project",
+      "category": "",
+      "description": "",
+      "images": [],
+      "videos": [],
+      "blocks": []
     }
   ],
   "options": {
@@ -138,7 +146,9 @@
       "image:cover:0": {
         "x": 0,
         "y": 0,
-        "scale": 1
+        "scale": 1,
+        "rotate": 0,
+        "layer": 0
       },
       "image:slide:6": {},
       "gallery": {},
@@ -324,8 +334,8 @@
         "y": 1,
         "frame": "none",
         "hover": "none",
-        "ratio": "original",
-        "radius": 26
+        "ratio": "3/4",
+        "radius": 28
       },
       "slide:4": {},
       "slide:5": {},
