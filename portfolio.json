@@ -98,7 +98,7 @@
   "options": {
     "availability": true,
     "mode": true,
-    "loading": true,
+    "loading": false,
     "cursor": true,
     "slideshow": true,
     "visibility": {
@@ -847,7 +847,8 @@
     "slideEffect": "Fade",
     "slideTransitionMs": 900,
     "cinematicLayout": 1,
-    "loadingImage": "artwork/a7dfecf7-bc08-4343-9782-d23c49b8158d.png"
+    "loadingImage": "artwork/a7dfecf7-bc08-4343-9782-d23c49b8158d.png",
+    "welcomeSize": 300
   },
   "highlights": [
     {
