@@ -8,7 +8,7 @@
     {
       "title": "Assaf",
       "category": "",
-      "description": "animated series ",
+      "description": "animated series  about  desert rescue team the main charchter will join ",
       "images": [
         "artwork/4cff67ca-7693-4277-93a2-64dc60e69463.png",
         "artwork/e170f7f0-69ff-4622-a992-a633546e390b.jpg",
@@ -317,7 +317,7 @@
         "gallery": {
           "desktop": {
             "x": 16,
-            "y": -24,
+            "y": -16,
             "w": 1277.7777709960938,
             "h": 1068.2222290039062
           }
