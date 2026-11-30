@@ -330,6 +330,10 @@
         {
           "path": "artwork/a6fd2006-4c1d-4f28-95b7-f837344cc98e.gif",
           "name": "Untitled-1.gif"
+        },
+        {
+          "path": "artwork/8c253f80-565c-4825-b904-a16a39e0c099.gif",
+          "name": "Untitled-1.gif"
         }
       ],
       "music": "artwork/e931bacf-338b-4d1e-91a5-cf48cacaf0c6.mp3",
@@ -851,7 +855,7 @@
     "slideEffect": "Fade",
     "slideTransitionMs": 900,
     "cinematicLayout": 1,
-    "loadingImage": "artwork/a6fd2006-4c1d-4f28-95b7-f837344cc98e.gif",
+    "loadingImage": "artwork/8c253f80-565c-4825-b904-a16a39e0c099.gif",
     "welcomeSize": 500,
     "welcomeText": ""
   },
