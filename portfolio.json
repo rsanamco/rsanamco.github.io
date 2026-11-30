@@ -852,7 +852,8 @@
     "slideTransitionMs": 900,
     "cinematicLayout": 1,
     "loadingImage": "artwork/a6fd2006-4c1d-4f28-95b7-f837344cc98e.gif",
-    "welcomeSize": 500
+    "welcomeSize": 500,
+    "welcomeText": ""
   },
   "highlights": [
     {
