@@ -334,6 +334,10 @@
         {
           "path": "artwork/8c253f80-565c-4825-b904-a16a39e0c099.gif",
           "name": "Untitled-1.gif"
+        },
+        {
+          "path": "artwork/b5d68b87-9f0e-47d3-a82d-27eeaeccf9ee.jpg",
+          "name": "1000386365.jpg"
         }
       ],
       "music": "artwork/e931bacf-338b-4d1e-91a5-cf48cacaf0c6.mp3",
@@ -453,12 +457,28 @@
           "desktop": {
             "x": 0,
             "y": 8
+          },
+          "tablet": {
+            "x": 312,
+            "y": 880
           }
         },
         "image:cover:1": {
           "desktop": {
             "x": 0,
             "y": 8
+          }
+        },
+        "image:slide:1": {
+          "tablet": {
+            "x": 240,
+            "y": -64
+          }
+        },
+        "image:slide:0": {
+          "tablet": {
+            "x": 160,
+            "y": 560
           }
         }
       }
@@ -857,7 +877,8 @@
     "cinematicLayout": 1,
     "loadingImage": "artwork/8c253f80-565c-4825-b904-a16a39e0c099.gif",
     "welcomeSize": 500,
-    "welcomeText": ""
+    "welcomeText": "",
+    "welcomeCover": "artwork/b5d68b87-9f0e-47d3-a82d-27eeaeccf9ee.jpg"
   },
   "highlights": [
     {
