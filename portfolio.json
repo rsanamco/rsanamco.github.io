@@ -398,7 +398,7 @@
         },
         "gallery": {
           "desktop": {
-            "x": 8,
+            "x": 32,
             "y": -16,
             "w": 1394,
             "h": 966
@@ -437,8 +437,12 @@
         },
         "workHeading": {
           "desktop": {
-            "x": 0,
-            "y": -32
+            "x": 24,
+            "y": -16
+          },
+          "tablet": {
+            "x": 184,
+            "y": -480
           }
         },
         "filters": {
@@ -479,6 +483,10 @@
           "tablet": {
             "x": 160,
             "y": 560
+          },
+          "desktop": {
+            "x": 32,
+            "y": 8
           }
         }
       }
@@ -875,10 +883,10 @@
     "slideEffect": "Fade",
     "slideTransitionMs": 900,
     "cinematicLayout": 1,
-    "loadingImage": "artwork/8c253f80-565c-4825-b904-a16a39e0c099.gif",
     "welcomeSize": 500,
     "welcomeText": "",
-    "welcomeCover": "artwork/b5d68b87-9f0e-47d3-a82d-27eeaeccf9ee.jpg"
+    "welcomeCover": "artwork/b5d68b87-9f0e-47d3-a82d-27eeaeccf9ee.jpg",
+    "welcomeBackground": "#17130e"
   },
   "highlights": [
     {
