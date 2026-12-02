@@ -432,7 +432,20 @@
       }
     },
     "canvas": {
-      "items": [],
+      "items": [
+        {
+          "id": "e7d93a6f-2299-4c00-8f15-6fbf7990a321",
+          "kind": "frame",
+          "value": "",
+          "x": 7.453704366878587,
+          "y": 1682.33349609375,
+          "w": 30,
+          "h": 80,
+          "size": 28,
+          "color": "#ffffff",
+          "radius": 8
+        }
+      ],
       "positions": {
         "image:cover:0": {
           "desktop": {
