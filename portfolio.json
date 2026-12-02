@@ -94,7 +94,7 @@
     },
     {
       "title": "Unplug",
-      "category": "",
+      "category": "Animation short",
       "description": "",
       "images": [
         "artwork/8bb9fef7-b0d0-4e96-948d-627509945b18.jpg",
@@ -240,7 +240,6 @@
       "image:art:0:0": {},
       "heroSubtitle": {},
       "bio": {},
-      "navContact": {},
       "mode": {},
       "image:slide:0": {},
       "workHeading": {},
@@ -262,15 +261,10 @@
       "image:slide:2": {},
       "image:slide:3": {},
       "image:cover:1": {},
-      "navigation": {
-        "x": 0,
-        "y": 0
-      },
       "brandName": {
         "hidden": true
       },
       "image:banner": {},
-      "navAbout": {},
       "image:logo": {},
       "aboutHeading": {},
       "extras": {},
@@ -296,9 +290,6 @@
         "heroSubtitle": {
           "desktop": {}
         },
-        "navAbout": {
-          "desktop": {}
-        },
         "about": {
           "desktop": {
             "hidden": false
@@ -311,9 +302,6 @@
           "desktop": {}
         },
         "extras": {
-          "desktop": {}
-        },
-        "navContact": {
           "desktop": {}
         },
         "mode": {
@@ -329,9 +317,6 @@
           "desktop": {}
         },
         "footer": {
-          "desktop": {}
-        },
-        "navigation": {
           "desktop": {}
         },
         "brandName": {
@@ -562,8 +547,8 @@
           "desktop": {
             "x": 16,
             "y": 40,
-            "w": 1441.75,
-            "h": 1965.5
+            "w": 1353.25,
+            "h": 2056.25
           }
         },
         "aboutHeading": {
@@ -595,23 +580,12 @@
             "h": 677
           }
         },
-        "navAbout": {
-          "desktop": {
-            "hidden": true
-          }
-        },
-        "navContact": {
-          "desktop": {
-            "x": -8,
-            "y": 0
-          }
-        },
         "workHeading": {
           "desktop": {
             "x": 200,
             "y": -264,
-            "w": 1332.25,
-            "h": 67.75
+            "w": 1308.25,
+            "h": 36.5
           },
           "tablet": {
             "x": 160,
@@ -628,8 +602,8 @@
           "desktop": {
             "x": 8,
             "y": 16,
-            "w": 1328.25,
-            "h": 2179.75
+            "w": 1348.25,
+            "h": 2183.5
           },
           "tablet": {
             "x": 48,
@@ -682,14 +656,6 @@
             "y": 48
           }
         },
-        "navigation": {
-          "desktop": {
-            "x": -24,
-            "y": 0,
-            "w": 417.75,
-            "h": 90
-          }
-        },
         "links": {
           "desktop": {
             "x": 0,
@@ -706,8 +672,8 @@
           "desktop": {
             "x": 0,
             "y": 0,
-            "w": 1295.75,
-            "h": 49.75
+            "w": 1315.5,
+            "h": 46.5
           }
         }
       }
