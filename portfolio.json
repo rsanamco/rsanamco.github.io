@@ -921,8 +921,7 @@
     "cinematicLayout": 1,
     "welcomeSize": 500,
     "welcomeText": "",
-    "welcomeCover": "artwork/0b37867e-596a-4ec6-ab22-6a9246d1160a.jpg",
-    "welcomeBackground": "#17130e",
+    "welcomeBackground": "#262221",
     "loadingImage": "artwork/838dc2dd-da4b-40ac-aebf-b92dcb2b39a5.gif"
   },
   "highlights": [
