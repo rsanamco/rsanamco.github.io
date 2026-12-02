@@ -149,10 +149,7 @@
       "image:art:0:3": {},
       "image:art:0:0": {},
       "heroSubtitle": {},
-      "about": {},
-      "aboutHeading": {},
       "bio": {},
-      "extras": {},
       "navContact": {},
       "mode": {},
       "image:slide:0": {},
@@ -181,7 +178,13 @@
       },
       "image:banner": {},
       "navAbout": {},
-      "image:logo": {}
+      "image:logo": {},
+      "aboutHeading": {},
+      "extras": {
+        "x": 0,
+        "y": 0
+      },
+      "about": {}
     },
     "studio": {
       "responsive": {
