@@ -202,7 +202,8 @@
       "highlights": {
         "align": "center"
       },
-      "footer": {}
+      "footer": {},
+      "contact": {}
     },
     "sectionOrder": [
       "heroTitle",
@@ -255,7 +256,10 @@
       "image:logo": {},
       "aboutHeading": {},
       "extras": {},
-      "about": {}
+      "about": {},
+      "contact": {},
+      "links": {},
+      "contactHeading": {}
     },
     "studio": {
       "responsive": {
@@ -313,6 +317,15 @@
           "desktop": {}
         },
         "brandName": {
+          "desktop": {}
+        },
+        "contact": {
+          "desktop": {}
+        },
+        "links": {
+          "desktop": {}
+        },
+        "contactHeading": {
           "desktop": {}
         }
       },
@@ -655,6 +668,18 @@
             "y": 0,
             "w": 417.75,
             "h": 90
+          }
+        },
+        "links": {
+          "desktop": {
+            "x": 0,
+            "y": 64
+          }
+        },
+        "contactHeading": {
+          "desktop": {
+            "x": 0,
+            "y": 8
           }
         }
       }
