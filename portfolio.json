@@ -149,7 +149,6 @@
       "image:art:0:3": {},
       "image:art:0:0": {},
       "heroSubtitle": {},
-      "navAbout": {},
       "about": {
         "hidden": true
       },
@@ -182,7 +181,8 @@
       "brandName": {
         "hidden": true
       },
-      "image:banner": {}
+      "image:banner": {},
+      "navAbout": {}
     },
     "studio": {
       "responsive": {
