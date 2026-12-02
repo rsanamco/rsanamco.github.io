@@ -27,7 +27,8 @@
       "videos": [],
       "blocks": [],
       "hidden": false,
-      "role": "background and visual art"
+      "role": "background and visual art",
+      "audio": "artwork/3be9dab9-67f7-4222-9974-68069ce819f9.mp3"
     },
     {
       "title": "Assaf",
@@ -89,6 +90,13 @@
     {
       "title": "New project",
       "category": "",
+      "description": "",
+      "images": [],
+      "videos": [],
+      "blocks": []
+    },
+    {
+      "title": "New project",
       "description": "",
       "images": [],
       "videos": [],
@@ -157,7 +165,10 @@
       "image:slide:2": {},
       "image:slide:3": {},
       "image:cover:1": {},
-      "navigation": {}
+      "navigation": {},
+      "brandName": {
+        "hidden": true
+      }
     },
     "studio": {
       "responsive": {
@@ -210,6 +221,9 @@
           "desktop": {}
         },
         "navigation": {
+          "desktop": {}
+        },
+        "brandName": {
           "desktop": {}
         }
       },
@@ -338,6 +352,10 @@
         {
           "path": "artwork/b5d68b87-9f0e-47d3-a82d-27eeaeccf9ee.jpg",
           "name": "1000386365.jpg"
+        },
+        {
+          "path": "artwork/0205f8b6-afc7-4c2c-adc8-7208c651c97f.gif",
+          "name": "Untitled-1.gif"
         }
       ],
       "music": "artwork/e931bacf-338b-4d1e-91a5-cf48cacaf0c6.mp3",
@@ -886,7 +904,8 @@
     "welcomeSize": 500,
     "welcomeText": "",
     "welcomeCover": "artwork/b5d68b87-9f0e-47d3-a82d-27eeaeccf9ee.jpg",
-    "welcomeBackground": "#17130e"
+    "welcomeBackground": "#17130e",
+    "loadingImage": "artwork/0205f8b6-afc7-4c2c-adc8-7208c651c97f.gif"
   },
   "highlights": [
     {
@@ -937,5 +956,6 @@
   },
   "heroTitle": "Amal Hesham",
   "banner": "artwork/fd2dbc68-64f9-46fc-98aa-16d79e8d0997.png",
-  "logo": "artwork/424c7eb3-f1df-49d4-8a2a-d9795104a1fe.png"
+  "logo": "artwork/424c7eb3-f1df-49d4-8a2a-d9795104a1fe.png",
+  "brandName": ""
 }
