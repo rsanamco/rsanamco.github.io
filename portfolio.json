@@ -493,8 +493,8 @@
         },
         "work": {
           "desktop": {
-            "x": 0,
-            "y": 0
+            "x": 8,
+            "y": 16
           }
         },
         "highlights": {
@@ -927,7 +927,7 @@
     "welcomeText": "",
     "welcomeBackground": "#1a1819",
     "loadingImage": "artwork/838dc2dd-da4b-40ac-aebf-b92dcb2b39a5.gif",
-    "projectPageColor": "#1a1819",
+    "projectPageColor": "#f5f1df",
     "welcomeCover": "artwork/07d6f9bf-28b4-4c00-aca6-0df5e6541fe8.png"
   },
   "highlights": [
