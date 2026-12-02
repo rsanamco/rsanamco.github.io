@@ -7,7 +7,7 @@
   "albums": [
     {
       "title": "Basement",
-      "category": "short scene",
+      "category": "animation short",
       "description": "short movie about kid curiosity in this old house",
       "images": [
         "artwork/982518f5-82f1-4052-bc2e-bac20df4b256.jpg",
@@ -93,10 +93,19 @@
       "audio": "artwork/2b5f9df7-6016-48c2-ad3b-41d42253f30c.mp3"
     },
     {
-      "title": "New project",
+      "title": "Unplug",
       "category": "",
       "description": "",
-      "images": [],
+      "images": [
+        "artwork/8bb9fef7-b0d0-4e96-948d-627509945b18.jpg",
+        "artwork/e60b195e-7507-4339-a9d6-5f7bf2aee9f8.jpg",
+        "artwork/e9e76be4-900b-4e97-80dd-42ec3542b97b.jpg",
+        "artwork/c663225e-7a1c-4368-b711-407399d0dbb4.jpg",
+        "artwork/53abc867-26c0-44db-a4a0-c4edb36b9215.jpg",
+        "artwork/a4a51c1b-830d-4331-8391-e17bf759b0ca.jpg",
+        "artwork/c1e47dac-7e2d-4875-880a-7f9b79655e8f.jpg",
+        "artwork/d26e19e2-a783-4de4-bb08-e596d645ed83.jpg"
+      ],
       "videos": [],
       "blocks": [],
       "hidden": true
@@ -120,7 +129,7 @@
     },
     {
       "title": "Green out Break ",
-      "category": "Game ",
+      "category": "Game",
       "description": "Game environment concept design in color key and prop desgin",
       "images": [
         "artwork/a57f2e85-f7c6-4135-a322-2711dc9e2b48.jpg",
@@ -183,7 +192,13 @@
     {
       "title": "New project",
       "description": "",
-      "images": [],
+      "images": [
+        "artwork/103722e9-d446-4e7a-9bda-48491c22c203.jpg",
+        "artwork/14499eb8-24da-4bbd-920a-3c53a6672578.jpg",
+        "artwork/3f856493-a3d6-4ace-b805-2177b32e64e5.jpg",
+        "artwork/8a6d7efa-e249-4242-a97f-58abb29bb8b4.jpg",
+        "artwork/0bf03498-d08d-400d-96c0-9c61250f19da.jpg"
+      ],
       "videos": [],
       "blocks": []
     }
@@ -545,10 +560,10 @@
         },
         "gallery": {
           "desktop": {
-            "x": 8,
+            "x": 16,
             "y": 40,
-            "w": 1293.25,
-            "h": 1604.25
+            "w": 1441.75,
+            "h": 1965.5
           }
         },
         "aboutHeading": {
@@ -593,10 +608,10 @@
         },
         "workHeading": {
           "desktop": {
-            "x": 192,
-            "y": -224,
-            "w": 1307.25,
-            "h": 20
+            "x": 200,
+            "y": -264,
+            "w": 1332.25,
+            "h": 67.75
           },
           "tablet": {
             "x": 160,
@@ -612,7 +627,9 @@
         "work": {
           "desktop": {
             "x": 8,
-            "y": 16
+            "y": 16,
+            "w": 1328.25,
+            "h": 2179.75
           },
           "tablet": {
             "x": 48,
@@ -683,6 +700,14 @@
           "desktop": {
             "x": 0,
             "y": 8
+          }
+        },
+        "footer": {
+          "desktop": {
+            "x": 0,
+            "y": 0,
+            "w": 1295.75,
+            "h": 49.75
           }
         }
       }
