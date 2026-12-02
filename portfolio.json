@@ -222,6 +222,13 @@
       "blocks": [],
       "category": "Animation short",
       "audio": "https://www.instagram.com/p/DUoinJLDdqL/"
+    },
+    {
+      "title": "New project",
+      "description": "",
+      "images": [],
+      "videos": [],
+      "blocks": []
     }
   ],
   "options": {
@@ -292,7 +299,11 @@
       "about": {},
       "contact": {},
       "links": {},
-      "contactHeading": {}
+      "contactHeading": {},
+      "image:cover:4": {},
+      "image:cover:3": {},
+      "image:cover:6": {},
+      "image:cover:5": {}
     },
     "studio": {
       "responsive": {
@@ -551,7 +562,11 @@
         "frame": "none",
         "rotation": 0,
         "color": "#65482f"
-      }
+      },
+      "cover:4": {},
+      "cover:3": {},
+      "cover:6": {},
+      "cover:5": {}
     },
     "canvas": {
       "items": [],
@@ -695,6 +710,22 @@
             "y": 0,
             "w": 1315.5,
             "h": 46.5
+          }
+        },
+        "image:cover:4": {
+          "desktop": {
+            "x": 0,
+            "y": 0,
+            "w": 624.25,
+            "h": 394.5
+          }
+        },
+        "image:cover:3": {
+          "desktop": {
+            "x": 0,
+            "y": 0,
+            "w": 645.5,
+            "h": 395
           }
         }
       }
