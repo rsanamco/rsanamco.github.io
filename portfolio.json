@@ -370,6 +370,14 @@
         {
           "path": "artwork/0205f8b6-afc7-4c2c-adc8-7208c651c97f.gif",
           "name": "Untitled-1.gif"
+        },
+        {
+          "path": "artwork/838dc2dd-da4b-40ac-aebf-b92dcb2b39a5.gif",
+          "name": "Untitled-1.gif"
+        },
+        {
+          "path": "artwork/0b37867e-596a-4ec6-ab22-6a9246d1160a.jpg",
+          "name": "Layer 161.jpg"
         }
       ],
       "music": "artwork/e931bacf-338b-4d1e-91a5-cf48cacaf0c6.mp3",
@@ -917,9 +925,9 @@
     "cinematicLayout": 1,
     "welcomeSize": 500,
     "welcomeText": "",
-    "welcomeCover": "artwork/b5d68b87-9f0e-47d3-a82d-27eeaeccf9ee.jpg",
+    "welcomeCover": "artwork/0b37867e-596a-4ec6-ab22-6a9246d1160a.jpg",
     "welcomeBackground": "#17130e",
-    "loadingImage": "artwork/0205f8b6-afc7-4c2c-adc8-7208c651c97f.gif"
+    "loadingImage": "artwork/838dc2dd-da4b-40ac-aebf-b92dcb2b39a5.gif"
   },
   "highlights": [
     {
