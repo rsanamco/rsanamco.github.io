@@ -388,9 +388,13 @@
         {
           "path": "artwork/f6991374-aa2b-4b3c-a2c7-51c7c4372553.mp3",
           "name": "babyboo13-cute-kawaii-lofi-_-heart-bubbles-619295.mp3"
+        },
+        {
+          "path": "artwork/233deded-a511-48c6-a698-2015a40e24b6.mp3",
+          "name": "babyboo13-cute-kawaii-lofi-_-heart-bubbles-619295.mp3"
         }
       ],
-      "music": "artwork/f6991374-aa2b-4b3c-a2c7-51c7c4372553.mp3",
+      "music": "artwork/233deded-a511-48c6-a698-2015a40e24b6.mp3",
       "loop": true,
       "volume": 40,
       "device": "desktop",
