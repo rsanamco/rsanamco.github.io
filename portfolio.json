@@ -7,7 +7,7 @@
   "albums": [
     {
       "title": "Basement",
-      "category": "animation short",
+      "category": "Animation short",
       "description": "short movie about kid curiosity in this old house",
       "images": [
         "artwork/982518f5-82f1-4052-bc2e-bac20df4b256.jpg",
@@ -153,7 +153,7 @@
     },
     {
       "title": "Stars Collector",
-      "category": "animation short",
+      "category": "Animation short",
       "description": "Art direction, lighting & Background painting",
       "images": [
         "artwork/043f0387-8996-4373-88a3-53a642a46229.jpg",
