@@ -224,11 +224,28 @@
       "audio": "https://www.instagram.com/p/DUoinJLDdqL/"
     },
     {
-      "title": "New project",
-      "description": "",
-      "images": [],
+      "title": "Musician Room",
+      "description": "desertion  of musician",
+      "images": [
+        "artwork/8f577232-36fe-4c1f-8246-522998a2fb87.jpg",
+        "artwork/f76d285d-deac-4636-a09c-bfc0520f9d88.jpg",
+        "artwork/60f15389-9006-49dd-92be-c8b924e0b6b0.jpg",
+        "artwork/e3fc0f8f-4091-4f2e-983d-561cce40ff50.jpg",
+        "artwork/55bcaff7-1380-4ba9-9d8c-4455199ed90c.jpg",
+        "artwork/3b1e72f6-fe26-4456-ae11-0e735e09cc41.jpg",
+        "artwork/4cf59c06-db4d-4adc-a1bb-5054a4dd311a.jpg",
+        "artwork/ca0a7eaa-bca4-46f8-a73b-83c41ec0d7d0.jpg",
+        "artwork/f48664e4-6844-4034-aba8-164a08152b68.jpg",
+        "artwork/967b20ee-4277-44b6-8349-4a1af1eec46c.jpg",
+        "artwork/4e11e0c2-c737-4617-b364-ae5f3191f7c4.jpg",
+        "artwork/80a3b7c3-5ccc-408c-b4ee-c34956655a27.jpg",
+        "artwork/4230bc2b-3e2b-475b-bd32-635d95a8a207.jpg",
+        "artwork/f646504c-9b0e-4371-b70b-c82b5d39a27b.jpg",
+        "artwork/ab6bf488-3775-49cf-99fe-cabbfdc0cd0f.png"
+      ],
       "videos": [],
-      "blocks": []
+      "blocks": [],
+      "category": "Animation short"
     }
   ],
   "options": {
@@ -630,7 +647,7 @@
         },
         "filters": {
           "desktop": {
-            "x": 56,
+            "x": 64,
             "y": -168
           }
         },
