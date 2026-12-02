@@ -376,6 +376,10 @@
         {
           "path": "artwork/0b37867e-596a-4ec6-ab22-6a9246d1160a.jpg",
           "name": "Layer 161.jpg"
+        },
+        {
+          "path": "artwork/07d6f9bf-28b4-4c00-aca6-0df5e6541fe8.png",
+          "name": "Layer 164.png"
         }
       ],
       "music": "artwork/e931bacf-338b-4d1e-91a5-cf48cacaf0c6.mp3",
@@ -921,8 +925,10 @@
     "cinematicLayout": 1,
     "welcomeSize": 500,
     "welcomeText": "",
-    "welcomeBackground": "#262221",
-    "loadingImage": "artwork/838dc2dd-da4b-40ac-aebf-b92dcb2b39a5.gif"
+    "welcomeBackground": "#1a1819",
+    "loadingImage": "artwork/838dc2dd-da4b-40ac-aebf-b92dcb2b39a5.gif",
+    "projectPageColor": "#1a1819",
+    "welcomeCover": "artwork/07d6f9bf-28b4-4c00-aca6-0df5e6541fe8.png"
   },
   "highlights": [
     {
