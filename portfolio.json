@@ -180,7 +180,8 @@
         "hidden": true
       },
       "image:banner": {},
-      "navAbout": {}
+      "navAbout": {},
+      "image:logo": {}
     },
     "studio": {
       "responsive": {
@@ -543,6 +544,14 @@
           "desktop": {
             "x": -16,
             "y": 80
+          }
+        },
+        "image:logo": {
+          "desktop": {
+            "x": 0,
+            "y": 0,
+            "w": 130,
+            "h": 99
           }
         }
       }
