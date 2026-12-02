@@ -380,9 +380,13 @@
         {
           "path": "artwork/07d6f9bf-28b4-4c00-aca6-0df5e6541fe8.png",
           "name": "Layer 164.png"
+        },
+        {
+          "path": "artwork/831ee71c-7d7f-4fcf-8344-bef741b7461f.mp3",
+          "name": "babyboo13-cute-kawaii-lofi-_-heart-bubbles-619295.mp3"
         }
       ],
-      "music": "artwork/e931bacf-338b-4d1e-91a5-cf48cacaf0c6.mp3",
+      "music": "artwork/831ee71c-7d7f-4fcf-8344-bef741b7461f.mp3",
       "loop": true,
       "volume": 40,
       "device": "desktop",
