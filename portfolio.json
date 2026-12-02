@@ -171,7 +171,8 @@
       "navigation": {},
       "brandName": {
         "hidden": true
-      }
+      },
+      "image:banner": {}
     },
     "studio": {
       "responsive": {
