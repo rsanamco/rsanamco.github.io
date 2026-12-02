@@ -440,20 +440,7 @@
       }
     },
     "canvas": {
-      "items": [
-        {
-          "id": "e7d93a6f-2299-4c00-8f15-6fbf7990a321",
-          "kind": "frame",
-          "value": "",
-          "x": 7.453704366878587,
-          "y": 1682.33349609375,
-          "w": 30,
-          "h": 80,
-          "size": 28,
-          "color": "#ffffff",
-          "radius": 8
-        }
-      ],
+      "items": [],
       "positions": {
         "image:cover:0": {
           "desktop": {
@@ -958,7 +945,26 @@
     "loadingImage": "artwork/838dc2dd-da4b-40ac-aebf-b92dcb2b39a5.gif",
     "projectPageColor": "#f5f1df",
     "welcomeCover": "artwork/07d6f9bf-28b4-4c00-aca6-0df5e6541fe8.png",
-    "mobileLayout": {}
+    "mobileLayout": {},
+    "recycleBin": [
+      {
+        "kind": "layer",
+        "item": {
+          "id": "e7d93a6f-2299-4c00-8f15-6fbf7990a321",
+          "kind": "frame",
+          "value": "",
+          "x": 7.453704366878587,
+          "y": 1682.33349609375,
+          "w": 30,
+          "h": 80,
+          "size": 28,
+          "color": "#ffffff",
+          "radius": 8
+        },
+        "index": 0,
+        "deletedAt": "2026-12-02T15:02:02.139Z"
+      }
+    ]
   },
   "highlights": [
     {
