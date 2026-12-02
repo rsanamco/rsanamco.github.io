@@ -190,17 +190,17 @@
       "blocks": []
     },
     {
-      "title": "New project",
-      "description": "",
+      "title": "Transylmenia",
+      "description": "egyption vampir farmar will get betten and start to find out the cure for that ",
       "images": [
+        "artwork/071c5d8b-469a-44eb-a5f0-3be4c4eb2317.jpg",
         "artwork/103722e9-d446-4e7a-9bda-48491c22c203.jpg",
         "artwork/14499eb8-24da-4bbd-920a-3c53a6672578.jpg",
-        "artwork/3f856493-a3d6-4ace-b805-2177b32e64e5.jpg",
-        "artwork/8a6d7efa-e249-4242-a97f-58abb29bb8b4.jpg",
         "artwork/0bf03498-d08d-400d-96c0-9c61250f19da.jpg"
       ],
       "videos": [],
-      "blocks": []
+      "blocks": [],
+      "category": "Game"
     }
   ],
   "options": {
@@ -639,7 +639,7 @@
         "highlights": {
           "desktop": {
             "x": 0,
-            "y": 8
+            "y": 16
           },
           "tablet": {
             "x": 344,
@@ -1150,12 +1150,12 @@
       "media": "artwork/8e588366-ec4a-4568-91c4-bf1f2df6b572.jpeg"
     },
     {
-      "title": "transylmenia",
+      "title": "Transylmenia",
       "media": "artwork/87147ae3-aa10-4319-b771-6ead1d9a102f.jpg"
     },
     {
       "media": "artwork/3c55128e-1dd6-4b6f-8ce9-76fc9b16966f.jpg",
-      "title": "green out break"
+      "title": "Green out Break"
     },
     {
       "title": "Basement",
