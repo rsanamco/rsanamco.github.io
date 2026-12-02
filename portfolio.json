@@ -140,7 +140,9 @@
       "image:art:0:0": {},
       "heroSubtitle": {},
       "navAbout": {},
-      "about": {},
+      "about": {
+        "hidden": true
+      },
       "aboutHeading": {},
       "bio": {},
       "extras": {},
