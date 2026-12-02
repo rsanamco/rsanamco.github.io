@@ -93,24 +93,6 @@
       "audio": "artwork/2b5f9df7-6016-48c2-ad3b-41d42253f30c.mp3"
     },
     {
-      "title": "Unplug",
-      "category": "Animation short",
-      "description": "",
-      "images": [
-        "artwork/8bb9fef7-b0d0-4e96-948d-627509945b18.jpg",
-        "artwork/e60b195e-7507-4339-a9d6-5f7bf2aee9f8.jpg",
-        "artwork/e9e76be4-900b-4e97-80dd-42ec3542b97b.jpg",
-        "artwork/c663225e-7a1c-4368-b711-407399d0dbb4.jpg",
-        "artwork/53abc867-26c0-44db-a4a0-c4edb36b9215.jpg",
-        "artwork/a4a51c1b-830d-4331-8391-e17bf759b0ca.jpg",
-        "artwork/c1e47dac-7e2d-4875-880a-7f9b79655e8f.jpg",
-        "artwork/d26e19e2-a783-4de4-bb08-e596d645ed83.jpg"
-      ],
-      "videos": [],
-      "blocks": [],
-      "hidden": true
-    },
-    {
       "title": "The secret within Rustom bash's walls",
       "category": "Game",
       "description": "Game concept for a murder case in 1940 egypt ",
@@ -152,6 +134,83 @@
       "links": "https://cyberartesano.itch.io/green-outbreak"
     },
     {
+      "title": "Musician Room",
+      "description": "desertion  of musician",
+      "images": [
+        "artwork/55bcaff7-1380-4ba9-9d8c-4455199ed90c.jpg",
+        "artwork/e3fc0f8f-4091-4f2e-983d-561cce40ff50.jpg",
+        "artwork/3b1e72f6-fe26-4456-ae11-0e735e09cc41.jpg",
+        "artwork/4cf59c06-db4d-4adc-a1bb-5054a4dd311a.jpg",
+        "artwork/ca0a7eaa-bca4-46f8-a73b-83c41ec0d7d0.jpg",
+        "artwork/f48664e4-6844-4034-aba8-164a08152b68.jpg",
+        "artwork/967b20ee-4277-44b6-8349-4a1af1eec46c.jpg",
+        "artwork/80a3b7c3-5ccc-408c-b4ee-c34956655a27.jpg",
+        "artwork/4230bc2b-3e2b-475b-bd32-635d95a8a207.jpg",
+        "artwork/f646504c-9b0e-4371-b70b-c82b5d39a27b.jpg",
+        "artwork/ab6bf488-3775-49cf-99fe-cabbfdc0cd0f.png",
+        "artwork/60f15389-9006-49dd-92be-c8b924e0b6b0.jpg"
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=fjM4vD6wZI4&list=PLHqxcCnHmSts"
+      ],
+      "blocks": [],
+      "category": "Animation short",
+      "audio": "https://www.youtube.com/watch?v=fjM4vD6wZI4&list=PLHqxcCnHmSts"
+    },
+    {
+      "title": "Transylmenia",
+      "description": "egyption vampir farmar will get betten and start to find out the cure for that ",
+      "images": [
+        "artwork/071c5d8b-469a-44eb-a5f0-3be4c4eb2317.jpg",
+        "artwork/103722e9-d446-4e7a-9bda-48491c22c203.jpg",
+        "artwork/14499eb8-24da-4bbd-920a-3c53a6672578.jpg",
+        "artwork/0bf03498-d08d-400d-96c0-9c61250f19da.jpg"
+      ],
+      "videos": [],
+      "blocks": [],
+      "category": "Game",
+      "audio": "artwork/b9194b11-d041-4f35-ae33-da2ad2902851.mp3"
+    },
+    {
+      "title": "Last Matchstick",
+      "description": "It's about child her family died in Gaza ",
+      "images": [
+        "artwork/e63fd153-fd94-4684-a8ca-b2dac3ec5726.jpeg",
+        "artwork/96f38599-c805-4f6e-afe8-67803e9462aa.jpg",
+        "artwork/31a86792-06ef-470a-87ed-bd4cd657a7b2.jpg",
+        "artwork/16c966f0-220d-49e4-92f1-e8b3f5a684dd.jpg",
+        "artwork/3ffbefb4-8758-4222-905b-cdb62c92ef98.jpg",
+        "artwork/24dfe657-c7d5-459c-85df-86bfd85d6086.jpg",
+        "artwork/17dae135-69a7-43d4-93af-d9d20ead9a4f.jpg",
+        "artwork/133303e4-7071-4911-a29c-40e2bc64c3a4.jpg",
+        "artwork/ab5994a5-a00a-4441-a88f-5dca4ca591b2.jpg"
+      ],
+      "videos": [
+        "https://www.instagram.com/reel/DUoinJLDdqL/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      ],
+      "blocks": [],
+      "category": "Animation short",
+      "audio": "artwork/cb3290f1-a3f4-4e11-9efd-e0e202bac94e.mp3"
+    },
+    {
+      "title": "Un Plug",
+      "description": "crowded day ",
+      "images": [
+        "artwork/82d0f47b-4f4e-44c2-8735-7fdfb21a8a31.jpg",
+        "artwork/220a2b9f-3a89-4fe7-a5f8-555102c52745.jpg",
+        "artwork/2e4549f0-bb29-4140-b802-fb5af75f2361.jpg",
+        "artwork/5f56f69f-8d7f-4796-b147-cfee88310fec.jpg",
+        "artwork/c17af38b-e7ae-4529-a71d-7813272d0084.jpg",
+        "artwork/31eeab9c-c25d-4c41-8ea1-8e8637246ed7.jpg",
+        "artwork/6312b05f-527e-4798-8b51-9f1e162cbb85.jpg",
+        "artwork/1724c223-6f60-4428-9227-0dde40a893a4.jpg"
+      ],
+      "videos": [],
+      "blocks": [],
+      "category": "Animation short",
+      "audio": "artwork/c14c5e39-d7d0-445a-bc6d-2812eecde7ef.mp3"
+    },
+    {
       "title": "Stars Collector",
       "category": "Animation short",
       "description": "Art direction, lighting & Background painting",
@@ -189,65 +248,6 @@
       "videos": [],
       "blocks": [],
       "audio": "artwork/109d2f02-4ef8-4734-aa5c-804da9b7d244.mp3"
-    },
-    {
-      "title": "Transylmenia",
-      "description": "egyption vampir farmar will get betten and start to find out the cure for that ",
-      "images": [
-        "artwork/071c5d8b-469a-44eb-a5f0-3be4c4eb2317.jpg",
-        "artwork/103722e9-d446-4e7a-9bda-48491c22c203.jpg",
-        "artwork/14499eb8-24da-4bbd-920a-3c53a6672578.jpg",
-        "artwork/0bf03498-d08d-400d-96c0-9c61250f19da.jpg"
-      ],
-      "videos": [],
-      "blocks": [],
-      "category": "Game",
-      "audio": "artwork/b9194b11-d041-4f35-ae33-da2ad2902851.mp3"
-    },
-    {
-      "title": "Last Matchstick",
-      "description": "It's about child her family died in Gaza ",
-      "images": [
-        "artwork/e63fd153-fd94-4684-a8ca-b2dac3ec5726.jpeg",
-        "artwork/31a86792-06ef-470a-87ed-bd4cd657a7b2.jpg",
-        "artwork/16c966f0-220d-49e4-92f1-e8b3f5a684dd.jpg",
-        "artwork/3ffbefb4-8758-4222-905b-cdb62c92ef98.jpg",
-        "artwork/24dfe657-c7d5-459c-85df-86bfd85d6086.jpg",
-        "artwork/96f38599-c805-4f6e-afe8-67803e9462aa.jpg",
-        "artwork/17dae135-69a7-43d4-93af-d9d20ead9a4f.jpg",
-        "artwork/133303e4-7071-4911-a29c-40e2bc64c3a4.jpg",
-        "artwork/ab5994a5-a00a-4441-a88f-5dca4ca591b2.jpg"
-      ],
-      "videos": [
-        "https://www.instagram.com/reel/DUoinJLDdqL/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
-      ],
-      "blocks": [],
-      "category": "Animation short",
-      "audio": "artwork/cb3290f1-a3f4-4e11-9efd-e0e202bac94e.mp3"
-    },
-    {
-      "title": "Musician Room",
-      "description": "desertion  of musician",
-      "images": [
-        "artwork/55bcaff7-1380-4ba9-9d8c-4455199ed90c.jpg",
-        "artwork/e3fc0f8f-4091-4f2e-983d-561cce40ff50.jpg",
-        "artwork/3b1e72f6-fe26-4456-ae11-0e735e09cc41.jpg",
-        "artwork/4cf59c06-db4d-4adc-a1bb-5054a4dd311a.jpg",
-        "artwork/ca0a7eaa-bca4-46f8-a73b-83c41ec0d7d0.jpg",
-        "artwork/f48664e4-6844-4034-aba8-164a08152b68.jpg",
-        "artwork/967b20ee-4277-44b6-8349-4a1af1eec46c.jpg",
-        "artwork/80a3b7c3-5ccc-408c-b4ee-c34956655a27.jpg",
-        "artwork/4230bc2b-3e2b-475b-bd32-635d95a8a207.jpg",
-        "artwork/f646504c-9b0e-4371-b70b-c82b5d39a27b.jpg",
-        "artwork/ab6bf488-3775-49cf-99fe-cabbfdc0cd0f.png",
-        "artwork/60f15389-9006-49dd-92be-c8b924e0b6b0.jpg"
-      ],
-      "videos": [
-        "https://www.youtube.com/watch?v=fjM4vD6wZI4&list=PLHqxcCnHmSts"
-      ],
-      "blocks": [],
-      "category": "Animation short",
-      "audio": "https://www.youtube.com/watch?v=fjM4vD6wZI4&list=PLHqxcCnHmSts"
     }
   ],
   "options": {
@@ -322,7 +322,9 @@
       "image:cover:4": {},
       "image:cover:3": {},
       "image:cover:6": {},
-      "image:cover:5": {}
+      "image:cover:5": {},
+      "image:cover:8": {},
+      "image:cover:2": {}
     },
     "studio": {
       "responsive": {
@@ -585,7 +587,9 @@
       "cover:4": {},
       "cover:3": {},
       "cover:6": {},
-      "cover:5": {}
+      "cover:5": {},
+      "cover:8": {},
+      "cover:2": {}
     },
     "canvas": {
       "items": [],
@@ -594,8 +598,8 @@
           "desktop": {
             "x": -240,
             "y": -8,
-            "w": 1283,
-            "h": 899.5556030273438
+            "w": 1300.5,
+            "h": 898.75
           }
         },
         "gallery": {
@@ -668,7 +672,7 @@
         "highlights": {
           "desktop": {
             "x": 0,
-            "y": 16
+            "y": 24
           },
           "tablet": {
             "x": 344,
@@ -678,7 +682,9 @@
         "image:cover:1": {
           "desktop": {
             "x": 0,
-            "y": 8
+            "y": 8,
+            "w": 667,
+            "h": 876.75
           }
         },
         "image:slide:1": {
@@ -735,8 +741,8 @@
           "desktop": {
             "x": 0,
             "y": 0,
-            "w": 624.25,
-            "h": 394.5
+            "w": 647.75,
+            "h": 420.5
           }
         },
         "image:cover:3": {
@@ -745,6 +751,22 @@
             "y": 0,
             "w": 645.5,
             "h": 395
+          }
+        },
+        "image:cover:5": {
+          "desktop": {
+            "x": 0,
+            "y": 0,
+            "w": 639.5,
+            "h": 428.5
+          }
+        },
+        "image:cover:6": {
+          "desktop": {
+            "x": 0,
+            "y": 0,
+            "w": 642,
+            "h": 403.75
           }
         }
       }
@@ -1170,6 +1192,29 @@
         },
         "index": 0,
         "deletedAt": "2026-12-02T15:02:02.139Z"
+      },
+      {
+        "kind": "project",
+        "item": {
+          "title": "Unplug",
+          "category": "Animation short",
+          "description": "",
+          "images": [
+            "artwork/8bb9fef7-b0d0-4e96-948d-627509945b18.jpg",
+            "artwork/e60b195e-7507-4339-a9d6-5f7bf2aee9f8.jpg",
+            "artwork/e9e76be4-900b-4e97-80dd-42ec3542b97b.jpg",
+            "artwork/c663225e-7a1c-4368-b711-407399d0dbb4.jpg",
+            "artwork/53abc867-26c0-44db-a4a0-c4edb36b9215.jpg",
+            "artwork/a4a51c1b-830d-4331-8391-e17bf759b0ca.jpg",
+            "artwork/c1e47dac-7e2d-4875-880a-7f9b79655e8f.jpg",
+            "artwork/d26e19e2-a783-4de4-bb08-e596d645ed83.jpg"
+          ],
+          "videos": [],
+          "blocks": [],
+          "hidden": true
+        },
+        "index": 2,
+        "deletedAt": "2026-12-02T20:54:43.202Z"
       }
     ]
   },
@@ -1197,10 +1242,6 @@
     {
       "title": "Basement",
       "media": "artwork/7708a6b2-f380-4081-b680-b4a09873861f.jpg"
-    },
-    {
-      "title": "Un plug ",
-      "media": "artwork/437abec5-2bae-41e6-8250-fceb41328e02.jpg"
     }
   ],
   "heroSubtitle": "I’m a creative 2D Background and Visual Development Artist with a strong background in animation and games.My work is driven by imagination, visual storytelling, and a passion for creating worlds with personality and atmosphere. With a strong understanding of color, lighting, composition, and perspective, I create stylized and hand-painted environments that support the story and artistic vision of each project.I enjoy exploring different art styles, developing creative concepts, and transforming ideas into meaningful visual experiences.",
