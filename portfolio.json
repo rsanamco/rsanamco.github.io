@@ -121,7 +121,7 @@
     "slideshow": true,
     "visibility": {
       "mode": "all",
-      "about": "all"
+      "aboutHeading": "all"
     },
     "sectionStyles": {
       "heroTitle": {},
@@ -149,9 +149,7 @@
       "image:art:0:3": {},
       "image:art:0:0": {},
       "heroSubtitle": {},
-      "about": {
-        "hidden": true
-      },
+      "about": {},
       "aboutHeading": {},
       "bio": {},
       "extras": {},
@@ -460,9 +458,7 @@
           }
         },
         "about": {
-          "desktop": {
-            "hidden": true
-          }
+          "desktop": {}
         },
         "navAbout": {
           "desktop": {
@@ -959,7 +955,7 @@
       "media": "artwork/437abec5-2bae-41e6-8250-fceb41328e02.jpg"
     }
   ],
-  "heroSubtitle": "I’m a creative 2D Background and Visual Development Artist with a strong background in animation and games.\n\nMy work is driven by imagination, visual storytelling, and a passion for creating worlds with personality and atmosphere. With a strong understanding of color, lighting, composition, and perspective, I create stylized and hand-painted environments that support the story and artistic vision of each project.\n\nI enjoy exploring different art styles, developing creative concepts, and transforming ideas into meaningful visual experiences.",
+  "heroSubtitle": "I’m a creative 2D Background and Visual Development Artist with a strong background in animation and games.My work is driven by imagination, visual storytelling, and a passion for creating worlds with personality and atmosphere. With a strong understanding of color, lighting, composition, and perspective, I create stylized and hand-painted environments that support the story and artistic vision of each project.I enjoy exploring different art styles, developing creative concepts, and transforming ideas into meaningful visual experiences.",
   "appearance": {
     "background": "#1a1819",
     "text": "#e3e3e3",
