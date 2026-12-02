@@ -1216,6 +1216,31 @@
         },
         "index": 2,
         "deletedAt": "2026-12-02T20:54:43.202Z"
+      },
+      {
+        "kind": "layer",
+        "item": {
+          "id": "02344795-27a5-4951-a365-6ce4587a08fe",
+          "kind": "text",
+          "value": "Double-click to edit",
+          "x": 55.390625,
+          "y": 1170.25,
+          "w": 30,
+          "h": 80,
+          "size": 28,
+          "color": "#ffffff",
+          "radius": 8,
+          "devices": {
+            "desktop": {
+              "x": 55.390625,
+              "y": 1170.25,
+              "w": 30,
+              "h": 80
+            }
+          }
+        },
+        "index": 0,
+        "deletedAt": "2026-12-02T22:32:52.298Z"
       }
     ],
     "welcomeButton": "skip"
