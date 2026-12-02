@@ -72,12 +72,21 @@
       "hidden": true
     },
     {
-      "title": "New project",
-      "category": "",
-      "description": "",
-      "images": [],
+      "title": "The secret within Rustom bash's walls",
+      "category": "game",
+      "description": "game concept for a murder case ",
+      "images": [
+        "artwork/9af81c3a-c0f9-4653-8186-db2537698045.jpg",
+        "artwork/8ae873bf-81a6-4883-9bbe-d175540eec49.jpg",
+        "artwork/6b2c4a18-e7f8-4355-a75a-aa71b6706afe.jpg",
+        "artwork/dd083dae-5c5d-4746-9ab4-f96deff7303c.jpg",
+        "artwork/5ba85e01-bd2e-41a5-b933-afd8b6f17a34.jpg",
+        "artwork/8b95f238-ed69-4dc6-8894-fc640886c5bd.jpg",
+        "artwork/c2a8ae12-c829-4377-a26a-dee412c8308c.gif"
+      ],
       "videos": [],
-      "blocks": []
+      "blocks": [],
+      "audio": "artwork/d6f69b57-ffa6-4339-af97-c4accd7365f8.mp3"
     },
     {
       "title": "New project",
