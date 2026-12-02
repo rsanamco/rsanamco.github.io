@@ -179,12 +179,12 @@
       "image:banner": {},
       "navAbout": {},
       "image:logo": {},
-      "aboutHeading": {},
       "extras": {
         "x": 0,
         "y": 0
       },
-      "about": {}
+      "about": {},
+      "aboutHeading": {}
     },
     "studio": {
       "responsive": {
@@ -207,10 +207,14 @@
           "desktop": {}
         },
         "about": {
-          "desktop": {}
+          "desktop": {
+            "hidden": false
+          }
         },
         "aboutHeading": {
-          "desktop": {}
+          "desktop": {
+            "hidden": false
+          }
         },
         "bio": {
           "desktop": {}
