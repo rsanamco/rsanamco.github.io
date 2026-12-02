@@ -43,7 +43,6 @@
         "artwork/7163d1bc-7304-4d1d-9d3b-bec75af89830.jpg",
         "artwork/23a41682-0b0b-496e-8d3a-983876f1f4fc.jpeg",
         "artwork/f0f0dba7-aa8a-4792-9857-cf2947b3c2bb.jpg",
-        "artwork/967868ce-7cbe-46a9-b30d-d5213a7c25ef.jpg",
         "artwork/050ef994-8926-49c5-a4c8-8eb8045fd8db.jpg",
         "artwork/36ce2409-0f1b-4752-a98a-15a28438df1a.jpg",
         "artwork/4063a2a1-c665-48f0-93ef-c1474fcccc3c.jpg",
@@ -52,7 +51,37 @@
         "artwork/512a3f41-f43c-4473-b597-dcb086d32bf1.jpg",
         "artwork/59cf3fe8-b23e-4824-8513-3230829420b2.jpg",
         "artwork/c728ecf0-1c32-469b-ac09-05db37d57da8.jpg",
-        "artwork/f5b8afa8-aa08-41d0-80c1-d83c8d399b88.png"
+        "artwork/f5b8afa8-aa08-41d0-80c1-d83c8d399b88.png",
+        "artwork/8a2e2030-7b46-4ded-becc-9453f5a33bd2.jpg",
+        "artwork/66cc0bb1-4ec7-4980-8301-98cf343d6b70.jpg",
+        "artwork/33ba97ef-7d45-4b93-a3bd-cfc5d77366ac.jpg",
+        "artwork/111dc9f2-e253-4295-aad7-2d484162d871.jpg",
+        "artwork/53af8348-6fb8-4af6-8c62-c3cc560641e9.jpg",
+        "artwork/314f20c8-c8e3-4c39-82ab-261f06960729.jpg",
+        "artwork/5ba52e0d-e8e4-4943-98e6-4254ee39160c.jpg",
+        "artwork/92a7423b-0b41-48e5-8607-8430d2b99b1c.jpg",
+        "artwork/83a6f186-d03c-4617-9612-fb342eacebaf.jpg",
+        "artwork/1682fc4b-490d-43c0-af7f-99e07c7cf86d.jpg",
+        "artwork/9fc41558-b758-442f-a5e4-ab426f672e19.jpg",
+        "artwork/37db43ab-690c-44cb-b4b9-73bf66834cc7.jpg",
+        "artwork/4774e1b7-b1cf-4753-9e02-bf1ce8c1956f.jpg",
+        "artwork/6a71e952-a919-4541-bdd7-0a96f94b28af.jpg",
+        "artwork/48a79788-ac10-4428-8826-a2610bcce441.jpg",
+        "artwork/41806a75-6b03-4a2c-ab23-75b2542b7b20.jpg",
+        "artwork/178e5b42-4258-485e-b9a6-f8874a906ee9.jpg",
+        "artwork/045f7088-b6c1-4094-b290-5c54edee7a21.jpg",
+        "artwork/acaf5766-9d9b-4857-a859-ad7db0117df2.jpg",
+        "artwork/05d8b81f-7791-420d-b9fd-336bc9e6a7d4.jpg",
+        "artwork/fe789e9a-4a6e-48f6-8c9b-4ed9f4135ddc.jpg",
+        "artwork/adab938a-bc4b-4938-a9f2-43039488e402.jpg",
+        "artwork/fc17170d-714b-4c3b-bee3-024ecf66fe4c.jpg",
+        "artwork/a15d3896-253d-493f-a703-2d0e1214a4b6.png",
+        "artwork/2b03583e-26aa-4f1c-84fc-39a4af16e3eb.jpg",
+        "artwork/4eea700b-4a27-4551-8b9a-0b7f96c17195.jpg",
+        "artwork/fe8f0868-f23e-44e6-9939-53610391e77e.jpg",
+        "artwork/5f5725dc-6cca-4492-8670-e890f56e0a21.jpg",
+        "artwork/0fdf0c8b-c1b2-49b6-a549-f093718be3c8.jpg",
+        "artwork/638825ed-c2ff-4c9d-88b1-39968e5c577c.jpg"
       ],
       "videos": [],
       "blocks": [],
@@ -93,7 +122,20 @@
       "title": "New project",
       "category": "",
       "description": "",
-      "images": [],
+      "images": [
+        "artwork/a57f2e85-f7c6-4135-a322-2711dc9e2b48.jpg",
+        "artwork/5fd697f4-1ef2-449f-95d3-67dfbe6e9dc8.jpg",
+        "artwork/84369742-fce4-421c-ab1a-017c0561682c.jpg",
+        "artwork/39b76d45-8992-493e-867f-ea490e775ac7.jpg",
+        "artwork/bf7c5548-c671-4a47-b062-14ff4645922d.jpg",
+        "artwork/8672aeee-1b91-4dbf-b1b5-a6cac3edca2e.jpg",
+        "artwork/9109e30e-f805-4b47-bb9b-7ba1ab66240f.jpg",
+        "artwork/af12bc9f-0002-456a-9ff2-898a17d39f35.jpg",
+        "artwork/552899f1-1943-4f2a-8470-062c3d4ab4b2.jpg",
+        "artwork/c9745192-4128-4cf8-b695-a75d35fa4f14.jpg",
+        "artwork/b4863688-48bc-45c6-addc-bc1df9138584.jpg",
+        "artwork/b58f3216-a87f-48c6-a68d-153f522043ae.jpg"
+      ],
       "videos": [],
       "blocks": []
     },
@@ -206,7 +248,9 @@
           "desktop": {}
         },
         "about": {
-          "desktop": {}
+          "desktop": {
+            "hidden": false
+          }
         },
         "aboutHeading": {
           "desktop": {}
@@ -456,9 +500,9 @@
         "gallery": {
           "desktop": {
             "x": 8,
-            "y": -8,
-            "w": 1394,
-            "h": 966
+            "y": 40,
+            "w": 1293.25,
+            "h": 1604.25
           }
         },
         "aboutHeading": {
@@ -503,8 +547,10 @@
         },
         "workHeading": {
           "desktop": {
-            "x": 0,
-            "y": 0
+            "x": 192,
+            "y": -224,
+            "w": 1307.25,
+            "h": 20
           },
           "tablet": {
             "x": 160,
@@ -513,8 +559,8 @@
         },
         "filters": {
           "desktop": {
-            "x": 8,
-            "y": -32
+            "x": 56,
+            "y": -168
           }
         },
         "work": {
@@ -571,6 +617,14 @@
           "desktop": {
             "x": -16,
             "y": 48
+          }
+        },
+        "navigation": {
+          "desktop": {
+            "x": -24,
+            "y": 0,
+            "w": 417.75,
+            "h": 90
           }
         }
       }
