@@ -120,8 +120,7 @@
     "cursor": true,
     "slideshow": true,
     "visibility": {
-      "mode": "all",
-      "aboutHeading": "all"
+      "mode": "all"
     },
     "sectionStyles": {
       "heroTitle": {},
@@ -172,19 +171,19 @@
       "image:slide:2": {},
       "image:slide:3": {},
       "image:cover:1": {},
-      "navigation": {},
+      "navigation": {
+        "x": 0,
+        "y": 0
+      },
       "brandName": {
         "hidden": true
       },
       "image:banner": {},
       "navAbout": {},
       "image:logo": {},
-      "extras": {
-        "x": 0,
-        "y": 0
-      },
-      "about": {},
-      "aboutHeading": {}
+      "aboutHeading": {},
+      "extras": {},
+      "about": {}
     },
     "studio": {
       "responsive": {
@@ -207,14 +206,10 @@
           "desktop": {}
         },
         "about": {
-          "desktop": {
-            "hidden": false
-          }
+          "desktop": {}
         },
         "aboutHeading": {
-          "desktop": {
-            "hidden": false
-          }
+          "desktop": {}
         },
         "bio": {
           "desktop": {}
@@ -468,7 +463,10 @@
         },
         "aboutHeading": {
           "desktop": {
-            "hidden": true
+            "x": 16,
+            "y": -8,
+            "w": 163.75,
+            "h": 55
           }
         },
         "bio": {
@@ -478,11 +476,19 @@
         },
         "extras": {
           "desktop": {
-            "hidden": true
+            "x": 8,
+            "y": 24,
+            "w": 625.25,
+            "h": 29.25
           }
         },
         "about": {
-          "desktop": {}
+          "desktop": {
+            "x": 112,
+            "y": 392,
+            "w": 1342,
+            "h": 677
+          }
         },
         "navAbout": {
           "desktop": {
@@ -560,6 +566,12 @@
             "w": 130,
             "h": 99
           }
+        },
+        "heroSubtitle": {
+          "desktop": {
+            "x": -16,
+            "y": 48
+          }
         }
       }
     },
@@ -581,6 +593,11 @@
       },
       "workHeading": {
         "textAlign": "center"
+      },
+      "aboutHeading": {
+        "textAlign": "center",
+        "content": "Availability",
+        "fontSize": "30px"
       }
     },
     "globalSlides": {
