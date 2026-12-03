@@ -1,1 +1,1 @@
-Upload index.html and visual.js. Keep artwork and portfolio.json. Mobile layout overrides desktop positioning for core sections.
+Upload only index.html to your existing RSANAMCO repository. Keep portfolio.json, visual.js and artwork unchanged. Test on a new mobile tab and slow network. Roll back using the previous index.html if necessary.
